@@ -275,12 +275,12 @@ PrimeFaces.locales ['de'] = {
     timeOnlyTitle: 'Nur Zeit',
     timeText: 'Zeit',
     hourText: 'Stunde',
-    minuteText: 'Minute'
+    minuteText: 'Minute',
     secondText: 'Sekunde',
     currentText: 'Aktuelles Datum',
     ampm: false,
-    month, 'Monat',
-    week, 'Woche',
+    month: 'Monat',
+    week: 'Woche',
     day: 'Tag',
     allDayText: 'Ganzer Tag'
 };
