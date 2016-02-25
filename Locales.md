@@ -268,7 +268,7 @@ PrimeFaces.locales ['de'] = {
     dayNamesShort: ['Son', 'Mon', 'Die', 'Mit', 'Don', 'Fre', 'Sam'],
     dayNamesMin: ['S', 'M', 'D', 'M ', 'D', 'F ', 'S'],
     weekHeader: 'Woche',
-    FirstDay: 1,
+    firstDay: 1,
     isRTL: false,
     showMonthAfterYear: false,
     yearSuffix:'',
