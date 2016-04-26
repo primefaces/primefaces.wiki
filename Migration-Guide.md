@@ -1,5 +1,16 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
+## 5.3 to 6.0
+* If manually included, the primefaces.js include must be changed to include core.js and components.js
+* Following components were migrated from PrimeFaces Extensions to PrimeFaces:
+  - InputNumber
+  - Timeline
+  - Knob
+  - KeyFilter
+  - ImportConstants
+  - ImportEnum
+* ImportConstants: className has been renamed to type
+
 ## 5.2 to 5.3
 Fully backward compatible.
 
