@@ -10,6 +10,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   - ImportConstants
   - ImportEnum
 * ImportConstants: className has been renamed to type
+* Search Expressions: SEF was refactored to skip unrendered components per default. If you use it in your application, you must pass SearchExpressionFacade#Options#VISIT_UNRENDERED.
+* last facet in h:body: before 6.0, it was possible to use the last facade inside the h:body body tag to add resources. We never implemented this feature so it was just a random feature. Please use the last facet in h:head.
 
 ## 5.2 to 5.3
 Fully backward compatible.
