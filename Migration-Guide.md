@@ -11,7 +11,11 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   - ImportEnum
 * ImportConstants: className has been renamed to type
 * Search Expressions: SEF was refactored to skip unrendered components per default. If you would like to search for unrendered components in your application, please pass SearchExpressionFacade#Options#VISIT_UNRENDERED as option.
-* last facet in h:body: before 6.0, it was possible to use the last facade inside the h:body body tag to add resources. We never implemented this feature so it was just a random feature. Please use the last facet in h:head.
+* "last" facet for resources: before 6.0, it was possible to use the last facade inside any tag to add resources. We never implemented this feature so it was just a random feature. Please use the "last" facet only in h:head.
+* Dynamic Resource Loading: We reimplemented this feature, so that it will even work for other libraries like PrimeFaces Extensions. If you dynamically add components via Java code, please make sure you create the component via the #createComponent API. Example: 
+ColorPicker colorPicker = new ColorPicker();
+correct usage:
+ColorPicker colorPicker = (ColorPicker) FacesContext.getCurrentInstance().getApplication().createComponent(ColorPicker.COMPONENT_TYPE);
 
 ## 5.2 to 5.3
 Fully backward compatible.
