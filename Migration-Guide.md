@@ -4,10 +4,10 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * If manually included, the primefaces.js include must be changed to include core.js and components.js
 * The same also applies for the MenuRenderers of all PrimeFaces Layouts.  
   Please change  
-  '@ResourceDependency(library="primefaces", name="primefaces.js")'  
+  `@ResourceDependency(library="primefaces", name="primefaces.js")`  
   to  
-  '@ResourceDependency(library="primefaces", name="core.js"),  
-   @ResourceDependency(library="primefaces", name="components.js")'  
+  `@ResourceDependency(library="primefaces", name="core.js"),  
+   @ResourceDependency(library="primefaces", name="components.js")`  
 * Following components were migrated from PrimeFaces Extensions to PrimeFaces:
   - InputNumber
   - Timeline
