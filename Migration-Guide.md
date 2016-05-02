@@ -6,8 +6,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   Please change  
   `@ResourceDependency(library="primefaces", name="primefaces.js")`  
   to  
-`@ResourceDependency(library="primefaces", name="core.js"),  
-@ResourceDependency(library="primefaces", name="components.js")`  
+  `@ResourceDependency(library="primefaces", name="core.js"),  
+    @ResourceDependency(library="primefaces", name="components.js")`  
 * Following components were migrated from PrimeFaces Extensions to PrimeFaces:
   - InputNumber
   - Timeline
