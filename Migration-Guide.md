@@ -22,7 +22,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 `ColorPicker colorPicker = (ColorPicker) FacesContext.getCurrentInstance().getApplication().createComponent(ColorPicker.COMPONENT_TYPE);`  
 instead:  
 `ColorPicker colorPicker = new ColorPicker();`  
-* Per default, DataTable now skips processing all child components for some events like paging. If you need child processing, you can set skipChildren="false" on p:ajax.
+* Per default, DataTable now skips processing child components for some events like paging. If you need child processing, you can set skipChildren="false" on p:ajax.
 
 ## 5.2 to 5.3
 Fully backward compatible.
