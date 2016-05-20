@@ -23,6 +23,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 instead:  
 `ColorPicker colorPicker = new ColorPicker();`  
 * Per default, DataTable now skips processing child components for some events like paging. If you need child processing, you can set skipChildren="false" on p:ajax.
+* GMap Rectangles: SouthWest and NorthEast was rendered the wrong direction. You probably need to switch the constructor parameters of LatLngBounds now.
 
 ## 5.2 to 5.3
 Fully backward compatible.
