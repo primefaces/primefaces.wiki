@@ -24,7 +24,7 @@ instead:
 `ColorPicker colorPicker = new ColorPicker();`  
 * Per default, DataTable now skips processing child components for some events like paging. If you need child processing, you can set skipChildren="false" on p:ajax.
 * GMap Rectangles: SouthWest and NorthEast was rendered the wrong direction. You probably need to switch the constructor parameters of LatLngBounds now.
-* ContextMenu: ContextMenu must be placed AFTER the target component now.
+* ContextMenu: p:contextMenu must be placed AFTER the target component (e.g. datatable) in the xhtml now.
 
 ## 5.2 to 5.3
 Fully backward compatible.
