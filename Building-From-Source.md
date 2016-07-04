@@ -33,7 +33,7 @@ You need to edit pom.xml and update maven-jsf-plugin from 1.3.3-SNAPSHOT to 1.3.
 
 ### Building Primefaces Release versions
 
-If you would like to build release versions of Primefaces from sources, you can use release tags. Follow the steps below to check out 5.2 release.
+If you would like to build release versions of Primefaces from sources, you can use release tags. Follow the steps below to check out 6.0 release.
 
 `git clone https://github.com/primefaces/primefaces.git`
 
@@ -41,11 +41,11 @@ If you would like to build release versions of Primefaces from sources, you can 
 
 `git fetch --tags`
 
-`git checkout 5_2`
+`git checkout 6_0`
 
 `mvn clean install`
 
-Use `5_2` for 5.2 release, and so on.
+Use `6_0` for 6.0 release, and so on.
 
 ### How to minimize resources?
 
