@@ -9,12 +9,6 @@ cd to the maven-jsf-plugin directory
 
 `cd maven-jsf-plugin`
 
-Default clone points to master branch 1.3.3-SNAPSHOT, current project build require version 1.3.2, get it from tags. Fetch all tags to local and check out to 1.3.2 tag.
-
-`git fetch --tags`
-
-`git checkout 1_3_2`
-
 `mvn clean install`
 
 ## Building Primefaces 
@@ -22,8 +16,6 @@ Default clone points to master branch 1.3.3-SNAPSHOT, current project build requ
 ### Building Primefaces Snapshots
 
 Next thing to do is to build PrimeFaces itself, clone the code with git, cd to the primefaces folder and run maven build. Github master branch similar trunk branch in SVN. Building from master will result into SNAPSHOT version of current development. 
-
-You need to edit pom.xml and update maven-jsf-plugin from 1.3.3-SNAPSHOT to 1.3.2
 
 `git clone https://github.com/primefaces/primefaces.git`
 
