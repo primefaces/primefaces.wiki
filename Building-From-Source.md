@@ -23,6 +23,8 @@ Default clone points to master branch 1.3.3-SNAPSHOT, current project build requ
 
 Next thing to do is to build PrimeFaces itself, clone the code with git, cd to the primefaces folder and run maven build. Github master branch similar trunk branch in SVN. Building from master will result into SNAPSHOT version of current development. 
 
+You need to edit pom.xml and update maven-jsf-plugin from 1.3.3-SNAPSHOT to 1.3.2
+
 `git clone https://github.com/primefaces/primefaces.git`
 
 `cd primefaces`
