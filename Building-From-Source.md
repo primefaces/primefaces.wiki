@@ -21,6 +21,8 @@ Next thing to do is to build PrimeFaces itself, clone the code with git, cd to t
 
 `cd primefaces`
 
+There is a recent commit that update to jQuery 3.1 and it breaks many things. So you should replace the content of jquery.js with https://github.com/primefaces/primefaces/blob/928f919e2ab7670f0ffe4cf3578f5c87934a1ce4/src/main/resources/META-INF/resources/primefaces/jquery/jquery.js
+
 `mvn clean install`
 
 ### Building Primefaces Release versions
