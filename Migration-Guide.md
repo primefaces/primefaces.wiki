@@ -1,7 +1,7 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
 ## 6.0 to 6.1
-* If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: label must actually target a input component!
+* If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: a label must actually target a input component!
 If you don't use cc:editableValueHolder, a NPE will occur. See https://github.com/primefaces/primefaces/issues/2163.
 
 ## 5.3 to 6.0
