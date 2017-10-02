@@ -57,11 +57,11 @@ About the code you contribute
 
 ### Detailed Java code quality standards:
   
-  - All your code should compile and run in **Java 5.0**.
+  - All your code should compile and run in **Java 6.0**.
   - All comments, names of classes and variables, log messages, etc. must be **in English**.
   - All `.java` files must include the standard PrimeFaces copyright header.
   - All your code should follow the Java Code Conventions regarding variable/method/class naming.
-  - Maximum line size is 120 characters.
+  - Maximum line size is 160 characters.
   - Indentation should be made with 4 spaces, not tabs.
   - Line feeds should be UNIX-like (`\n`).
   - All .java source files should be pure ASCII. All .properties files should be ISO-8859-1. 
@@ -78,8 +78,8 @@ About the code you contribute
 
   - All tags, CSS styles, file names, etc. must be **in English**.
   - Lower case should be prefered for HTML/XML artifacts. The only exceptions are `DOCTYPE` and `CDATA` clauses.
-  - All HTML code should be XML-valid (i.e. all tags should be closed, attributes surrounded by commas, etc.)
-  - Maximum line size is 120 characters.
+  - All HTML code must be XML-valid (i.e. all tags should be closed, attributes surrounded by commas, etc.)
+  - Maximum line size is 160 characters.
   - Indentation should be made with 4 spaces, not tabs.
   - Line feeds should be UNIX-like (`\n`).
   - All .html and .xml source files should be pure ASCII, even if _content-type_ is set to a different encoding. 
