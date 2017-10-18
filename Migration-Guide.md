@@ -5,7 +5,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', facesContext.viewRoot)` instead `p:component('myTable')`. It also supports all search expressions, not only a id.
 * p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', facesContext.viewRoot)` instead `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
 * p:outputPanel 'delay' and 'global' has been removed and the default options of p:ajax are used (also for ignoreAutoUpdate and async).
-To get the same functionality as with 6.1, you must define `<p:ajax event="load" ignoreAutoUpdate="true" async="true" />`
+To get the same functionality as with 6.1, you must define `<p:ajax event="load" ignoreAutoUpdate="true" async="true" />`. Also 'delay' and 'global' can be used on p:ajax.
 
 ## 6.0 to 6.1
 * If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: a label must actually target a input component!
