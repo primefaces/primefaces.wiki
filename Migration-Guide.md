@@ -6,6 +6,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', facesContext.viewRoot)` instead `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
 * p:outputPanel 'delay' and 'global' has been removed. You need to define it via:
 `<p:ajax event="load" delay="1000" global="true" />`. 
+* autoUpdate attribute on outputPanel, fragment, messages and growl has been removed. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child.
 
 ## 6.0 to 6.1
 * If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: a label must actually target a input component!
