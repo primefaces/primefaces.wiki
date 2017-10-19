@@ -2,8 +2,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 ## 6.1 to 6.2
 * ROME has been updated to com.rometools:rome and therefore the packages has been changed
-* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', facesContext.viewRoot)` instead `p:component('myTable')`. It also supports all search expressions, not only a id.
-* p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', facesContext.viewRoot)` instead `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
+* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', facesContext.viewRoot)` instead of `p:component('myTable')`. It also supports all search expressions, not only a id.
+* p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', facesContext.viewRoot)` instead of `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
 * p:outputPanel 'delay' and 'global' has been removed. You need to define it via:
 `<p:ajax event="load" delay="1000" global="true" />`. 
 * autoUpdate attribute on outputPanel, fragment, messages and growl has been removed. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child.
