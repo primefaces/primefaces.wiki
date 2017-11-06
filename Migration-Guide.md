@@ -1,6 +1,7 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
 ## 6.1 to 6.2
+* As we upgraded to jQuery 2.x and did some refactoring on escaping, PFS requires now only 1 slash instead of 2 in the xhtml
 * ROME has been updated to com.rometools:rome and therefore the packages has been changed
 * p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', facesContext.viewRoot)` instead of `p:component('myTable')`. It also supports all search expressions, not only a id.
 * p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', facesContext.viewRoot)` instead of `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
