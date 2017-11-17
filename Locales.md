@@ -379,7 +379,7 @@ PrimeFaces.locales ['de'] = {
 };
 ```
 
-### Greek
+### Greek
 
 ```js
 PrimeFaces.locales['el'] = {
