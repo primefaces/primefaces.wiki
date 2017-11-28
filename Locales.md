@@ -14,6 +14,7 @@ PrimeFaces.locales ['en_US'] = {
     dayNamesShort: ['Sun', 'Mon', 'Tue', 'Wed', 'Tue', 'Fri', 'Sat'],
     dayNamesMin: ['S', 'M', 'T', 'W ', 'T', 'F ', 'S'],
     weekHeader: 'Week',
+    weekNumberTitle: 'W',
     firstDay: 1,
     isRTL: false,
     showMonthAfterYear: false,
