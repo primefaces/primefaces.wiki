@@ -3,7 +3,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 ## 6.1 to 6.2
 * As we upgraded to jQuery 2.x and did some refactoring on escaping, escaing ':' in PFS currently only requires 1 slash instead of 2 in the xhtml. See https://github.com/primefaces/primefaces/issues/2395
 * ROME has been updated to com.rometools:rome and therefore the package has been changed. See https://github.com/primefaces/primefaces/issues/2406
-* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', view)` instead of `p:component('myTable')`. It also supports all search expressions other than ids.See https://github.com/primefaces/primefaces/issues/2771
+* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', view)` instead of `p:component('myTable')`. It also supports all search expressions other than ids. See https://github.com/primefaces/primefaces/issues/2771
 * p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', view)` instead of `p:widgetVar('myTable')`. It also supports all search expressions other than ids. See https://github.com/primefaces/primefaces/issues/2771
 * Two attributes on p:outputPanel, 'delay' and 'global', have been removed. You need to define them via:
 `<p:ajax event="load" delay="1000" global="true" />`. See https://github.com/primefaces/primefaces/issues/2829 
