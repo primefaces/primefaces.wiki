@@ -9,7 +9,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 `<p:ajax event="load" delay="1000" global="true" />`. See https://github.com/primefaces/primefaces/issues/2829 
 * autoUpdate attribute on outputPanel, fragment, messages and growl has been removed. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child. See https://github.com/primefaces/primefaces/issues/2838
 * p:outputLabel: indicateRequired=true must be refactored to indicateRequired=auto or removed. See https://github.com/primefaces/primefaces/issues/2854.
-* Many methods of RequestContext are deprecated now as we do an internal splitup of internal functionalities and helpers for the end user. The deprecated methods in RequestContext are marked as @Deprecated and contain a hint for the new methods to use. The new base for helpers for the end user is now `PrimeFaces.current()`. RequestContext will be cleaned up and removed in the next release. See https://github.com/primefaces/primefaces/issues/2853
+* Many methods of RequestContext are deprecated now as we have done an internal splitup of internal functionalities and helpers for the end user. The deprecated methods in RequestContext are marked as @Deprecated and contain a hint for the new methods to use. The new base for helpers for the end user is now `PrimeFaces.current()`. RequestContext will be cleaned up and removed in the next release. See https://github.com/primefaces/primefaces/issues/2853
 
 ## 6.0 to 6.1
 * If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: a label must actually target a input component!
