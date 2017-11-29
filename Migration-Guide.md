@@ -1,15 +1,15 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
 ## 6.1 to 6.2
-* As we upgraded to jQuery 2.x and did some refactoring on escaping, escaing ':' in PFS requires now only 1 slash instead of 2 in the xhtml
-* ROME has been updated to com.rometools:rome and therefore the packages has been changed
-* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', view)` instead of `p:component('myTable')`. It also supports all search expressions, not only a id.
-* p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', view)` instead of `p:widgetVar('myTable')`. It also supports all search expressions, not only a id.
-* p:outputPanel 'delay' and 'global' has been removed. You need to define it via:
+* As we upgraded to jQuery 2.x and did some refactoring on escaping, escaing ':' in PFS currently only requires 1 slash instead of 2 in the xhtml
+* ROME has been updated to com.rometools:rome and therefore the package has been changed
+* p:component has been deprecated. Use `p:resolveClientId('@id(myTable)', view)` instead of `p:component('myTable')`. It also supports all search expressions other than ids.
+* p:widgetVar has been deprecated. Use `p:resolveWidgetVar('myTable', view)` instead of `p:widgetVar('myTable')`. It also supports all search expressions other than ids.
+* Two attributes on p:outputPanel, 'delay' and 'global', have been removed. You need to define them via:
 `<p:ajax event="load" delay="1000" global="true" />`. 
 * autoUpdate attribute on outputPanel, fragment, messages and growl has been removed. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child.
-* p:outputLabel: indicateRequired=true must be refactored to indicateRequired=auto or just removed. See https://github.com/primefaces/primefaces/issues/2854.
-* Many methods of RequestContext are deprecated now as we do a internal splitup of internal functionality and helpers for the enduser. The deprecated methods in RequestContext are marked as @Deprecated and contains a hint for the new methods to use. The new base for helpers for the enduser is now `PrimeFaces.current()`. RequestContext will be cleanuped and moved in the next release. 
+* p:outputLabel: indicateRequired=true must be refactored to indicateRequired=auto or removed. See https://github.com/primefaces/primefaces/issues/2854.
+* Many methods of RequestContext are deprecated now as we do an internal splitup of internal functionalities and helpers for the end user. The deprecated methods in RequestContext are marked as @Deprecated and contain a hint for the new methods to use. The new base for helpers for the end user is now `PrimeFaces.current()`. RequestContext will be cleaned up and removed in the next release. 
 
 ## 6.0 to 6.1
 * If you use p:outputLabel, which targets a composite component, the composite component must use cc:editableValueHolder to identify the target input component. NOTE: a label must actually target a input component!
