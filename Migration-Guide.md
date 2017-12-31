@@ -3,7 +3,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 ## 6.1 to 6.2
 
 #### Breaking Changes
-* As we upgraded to jQuery 3.x and did some refactoring on escaping, escaing ':' in PFS currently only requires 1 slash instead of 2 in the xhtml. See https://github.com/primefaces/primefaces/issues/2395
+* As we upgraded to jQuery 3.x and did some refactoring on escaping, escaping ':' in PFS currently only requires 1 slash instead of 2 in the xhtml. See https://github.com/primefaces/primefaces/issues/2395
 * As we upgraded to FontAwesome 5.x, some icon names have been changed. Please check: https://fontawesome.com/how-to-use/upgrading-from-4
 * Two attributes on p:outputPanel, 'delay' and 'global', have been removed. You need to define them via:
 `<p:ajax event="load" delay="1000" global="true" />`. See https://github.com/primefaces/primefaces/issues/2829 
