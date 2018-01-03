@@ -9,6 +9,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 `<p:ajax event="load" delay="1000" global="true" />`. See https://github.com/primefaces/primefaces/issues/2829 
 * p:outputLabel: indicateRequired=true must be refactored to indicateRequired=auto or removed. See https://github.com/primefaces/primefaces/issues/2854.
 * ROME has been updated to com.rometools:rome and therefore the package has been changed. See https://github.com/primefaces/primefaces/issues/2406
+* SelectOneMenu / ThemeSwitcher: If custom content (with p:column(s) as child) is used with POJOs and you have a default f:selectItem like "Choose...", null (value="#{null}") instead of empty string (value="") must be used.
 
 ### Others
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been deprecated. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child. See https://github.com/primefaces/primefaces/issues/2838
