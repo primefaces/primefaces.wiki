@@ -9,7 +9,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * p:outputLabel: indicateRequired=true must be refactored to indicateRequired=auto or removed. See https://github.com/primefaces/primefaces/issues/2854.
 * ROME has been updated to com.rometools:rome and therefore the package has been changed. See https://github.com/primefaces/primefaces/issues/2406
 * SelectOneMenu / ThemeSwitcher: If custom content (with p:column(s) as child) is used with POJOs and you have a default f:selectItem like "Choose...", null (value="#{null}") instead of empty string (value="") should be used. Otherwise the properties on the var can't be resolved and a exception will be thrown. 
-* Link/Button: if you use **href ** to reference application-internal relative links, you must add the context path manually. e.g. href="/someServlet" is now href="#{request.contextPath}/someServlet". For JSF views, it's better to use the **outcome** attribute as it also appends the ClientWindow- and Flow-Id if required.
+* Link/Button: if you use 'href' to reference application-internal relative links, you must add the context path manually. e.g. href="/someServlet" is now href="#{request.contextPath}/someServlet". For JSF views, it's better to use the 'outcome' attribute as it also appends the ClientWindow- and Flow-Id if required.
 
 ### Others
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been deprecated. In 6.2 every component can be autoUpdateable by adding `<p:autoUpdate />` as child. See https://github.com/primefaces/primefaces/issues/2838
