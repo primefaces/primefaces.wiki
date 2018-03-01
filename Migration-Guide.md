@@ -3,6 +3,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 ## 6.2 to 6.3
 
 #### Breaking Changes
+* Push and Mobile has been removed
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use 'p:autoUpdate' instead.
 
 ### Others
