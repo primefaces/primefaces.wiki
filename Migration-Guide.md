@@ -1,5 +1,14 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
+## 6.2 to 6.3
+
+#### Breaking Changes
+* autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use 'p:autoUpdate' instead.
+
+### Others
+
+
+
 ## 6.1 to 6.2
 
 #### Breaking Changes
