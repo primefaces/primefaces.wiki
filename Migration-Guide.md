@@ -6,7 +6,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Push has been removed. Please use the JSF2.3 socket or OmniFaces now.
 * Mobile has been removed in favor of responsive features.
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use `p:autoUpdate` instead.
-* `RequestContext` has been replaced by `PrimeFaces.current()`. `RequestContext` is still available as `PrimeRequestContext`  and should _NOT_ be used anymore by users.
+* `RequestContext` has been replaced by `PrimeFaces.current()`. `RequestContext` is still available as `PrimeRequestContext` but it should _NOT_ be used anymore by users.
 
 ### Others
 
