@@ -64,7 +64,7 @@ instead:
 * CommandButton: onclick will not be rendered if disable is set to false. This may cause unexpected behavior if the component is enabled on the client.
 
 ## 5.2 to 5.3
-Fully backward compatible.
+The captcha API changes to V2.
 
 ## 5.1 to 5.2
 Fully backward compatible.
