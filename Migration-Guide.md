@@ -12,10 +12,10 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 ### Others
 * Schedule: Schedule was updated to the newest FullCalender version and therefore some attributes are deprecated.
-1. Instead of slotMinutes, use slotDuration now (format: 12:30:00).
-2. Instead of firstHour, use scrollTime now (format 12:30:00).
-3. Instead of ignoreTimezone, use clientTimezone='local'
-4. Instead of axisFormat, use slotLabelFormat
+  * Instead of slotMinutes, use slotDuration now (format: 12:30:00).   
+  * Instead of firstHour, use scrollTime now (format 12:30:00).
+  * Instead of ignoreTimezone, use clientTimezone='local'
+  * Instead of axisFormat, use slotLabelFormat
 
 
 ## 6.1 to 6.2
