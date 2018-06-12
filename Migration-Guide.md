@@ -11,7 +11,11 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Button/Link: the href attribute doesn't automatically prepend the contextPath anymore. Use the outcome attribute for referencing JSF views in the same application or manually prepend it via #{request.contextPath}.
 
 ### Others
-
+* Schedule: Schedule was updated to the newest FullCalender version and therefore some attributes are deprecated.
+** Instead of slotMinutes, use slotDuration now (format: 12:30:00).
+** Instead of firstHour, use scrollTime now (format 12:30:00).
+** Instead of ignoreTimezone, use clientTimezone='local'
+** Instead of axisFormat, use slotLabelFormat
 
 
 ## 6.1 to 6.2
