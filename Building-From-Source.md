@@ -11,9 +11,9 @@ cd to the maven-jsf-plugin directory
 
 `mvn clean install`
 
-## Building Primefaces 
+## Building PrimeFaces 
 
-### Building Primefaces Snapshots
+### Building PrimeFaces Snapshots
 
 Next thing to do is to build PrimeFaces itself, clone the code with git, cd to the primefaces folder and run maven build. Github master branch similar trunk branch in SVN. Building from master will result into SNAPSHOT version of current development. 
 
@@ -23,9 +23,9 @@ Next thing to do is to build PrimeFaces itself, clone the code with git, cd to t
 
 `mvn clean install`
 
-### Building Primefaces Release versions
+### Building PrimeFaces Release versions
 
-If you would like to build release versions of Primefaces from sources, you can use release tags. Follow the steps below to check out 6.0 release.
+If you would like to build release versions of PrimeFaces from sources, you can use release tags. Follow the steps below to check out 6.0 release.
 
 `git clone https://github.com/primefaces/primefaces.git`
 
