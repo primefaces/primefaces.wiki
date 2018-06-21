@@ -1,1 +1,0 @@
-Migrting from Primefaces 2.x to primefaces 3.x and above no need to register component and renderer into file except custome componanat and rendere
