@@ -1,5 +1,7 @@
 PrimeFaces uses maven as the build tool. There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
 
+The minimal Java Development Kit (JDK) version to build Primefaces is 8.
+
 ## Build and Install maven-jsf-plugin 
 If you already have maven-jsf-plugin in your local maven repository you can skip this step.
 
