@@ -2,7 +2,7 @@ PrimeFaces uses maven as the build tool. There's a custom maven plugin to genera
 
 The minimal Java Development Kit (JDK) version to build Primefaces is 8.
 
-## Build and Install maven-jsf-plugin 
+## Build and Install maven-jsf-plugin (**not required anymore since 6.3!**)
 If you already have maven-jsf-plugin in your local maven repository you can skip this step.
 
 `git clone https://github.com/primefaces/maven-jsf-plugin.git`
