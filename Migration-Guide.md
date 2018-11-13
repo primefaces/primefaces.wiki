@@ -9,7 +9,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use `p:autoUpdate` instead.
 * OverlayPanel: `appendToBody` has been removed. Use `appendTo="@(body)"` instead.
 * Button/Link/MenuItem: the url/href attribute doesn't automatically prepend the contextPath anymore. Use the outcome attribute for referencing JSF views in the same application or manually prepend it via #{request.contextPath}.
-* SelectBooleanCheckbox: itemLabel has been deprecated in favor of label property. itemLabel will be removed in 7.0
 
 ### Others
 * Schedule: Schedule was updated to the newest FullCalender version and therefore some attributes are deprecated.
@@ -17,7 +16,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Instead of firstHour, use scrollTime now (format 12:30:00).
   * Instead of ignoreTimezone, use clientTimezone='local'
   * Instead of axisFormat, use slotLabelFormat
-
+* SelectBooleanCheckbox: itemLabel has been deprecated in favor of label property.
 
 ## 6.1 to 6.2
 
