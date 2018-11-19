@@ -15,4 +15,6 @@ Here are some measures that can be taken into account when using PrimeFaces's `f
 
 ## Outlook
 
-To further improve `fileUpload`'s security we are currently discussing if we should implement automatic virus checking, see https://github.com/primefaces/primefaces/issues/4256. If you like this idea, please vote up and feel free to bring own your own ideas as well.
+To further improve `fileUpload`'s security we are currently discussing if we should implement automatic virus checking, see https://github.com/primefaces/primefaces/issues/4256. If you like this idea, please vote up and feel free to bring in your own ideas as well.
+
+Edit: A pull request has already been created: https://github.com/primefaces/primefaces/pull/4259
