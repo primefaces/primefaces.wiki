@@ -16,7 +16,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Instead of firstHour, use scrollTime now (format 12:30:00).
   * Instead of ignoreTimezone, use clientTimezone='local'
   * Instead of axisFormat, use slotLabelFormat
-* SelectBooleanCheckbox: itemLabel has been deprecated in favor of label property.
 
 ## 6.1 to 6.2
 
