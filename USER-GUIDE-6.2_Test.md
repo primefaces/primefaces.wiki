@@ -365,17 +365,17 @@ dependencies. There’re some optional libraries for certain features. Licenses 
 any 3rd part work incorporated are compatible with the PrimeFaces Licenses.
 
 ```
-| Dependency | Version * | Type | Description
+| Dependency | Version * | Type | Description |
 |---|---|---|---|
-|JSF runtime |2.0, 2.1, 2.2, 2.3| Required| Apache MyFaces or Oracle Mojarra
-|itext |2.1.7 |Optional| DataExporter (PDF)
-|apache poi | 3.13 |Optional| DataExporter (Excel)
-|rome |1.5.0 |Optional |FeedReader
-|commons-fileupload| 1.3| Optional |FileUpload
-|commons-io |2.2| Optional| FileUpload
-|atmosphere | 2.4.6 |Optional |PrimeFaces Push
-|barcode4j-light |2.1 |Optional |Barcode
-|qrgen |1.4 |Optional |QR Code support for Barcode
+| JSF runtime | 2.0, 2.1, 2.2, 2.3 | Required | Apache MyFaces or Oracle Mojarra |
+| itext | 2.1.7 | Optional | DataExporter (PDF) |
+| apache poi | 3.13 | Optional | DataExporter (Excel) |
+| rome | 1.5.0 | Optional |FeedReader |
+| commons-fileupload | 1.3| Optional | FileUpload |
+| commons-io | 2.2 | Optional | FileUpload |
+| atmosphere | 2.4.6 | Optional |PrimeFaces Push |
+| barcode4j-light | 2.1 | Optional | Barcode |
+| qrgen | 1.4 | Optional | QR Code support for Barcode |
 ```
 *Listed versions are tested and known to be working with PrimeFaces, other versions of these
 dependencies may also work but not tested.
@@ -13890,7 +13890,4 @@ Solution is to use the outputPanel as a placeHolder.
 <p:commandButton update="out" actionListener="#{bean.list}" />
 ```
 Note that you won’t need an outputPanel if commandButton has no update attribute specified, in
-this case parent form will be updated partially implicitly making an outputPanel use obselete.
-
-**Deferred Loading**
-When this feature 
+this case parent form will be updated partially implicitly making an ou
