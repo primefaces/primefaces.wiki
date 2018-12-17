@@ -296,6 +296,7 @@
 </details>
 
 <details><summary>6.3</summary>
+
 * [1. Introduction]()
    * [1.1 What is PrimeFaces?](https://github.com/primefaces/primefaces/wiki/What-is-PrimeFaces%3F)
 * [2. Setup]()
@@ -303,4 +304,5 @@
    * [2.2 Dependencies](https://github.com/primefaces/primefaces/wiki/Dependencies)
    * [2.3 Configuration](https://github.com/primefaces/primefaces/wiki/Configuration)
    * [2.4 Hello World](https://github.com/primefaces/primefaces/wiki/Hello-World)
+
 </details>
