@@ -364,7 +364,7 @@ PrimeFaces only requires a JAVA 6+ runtime and a JSF 2.x implementation as manda
 dependencies. There’re some optional libraries for certain features. Licenses of all dependencies and
 any 3rd part work incorporated are compatible with the PrimeFaces Licenses.
 
-```
+
 | Dependency | Version * | Type | Description |
 |---|---|---|---|
 | JSF runtime | 2.0, 2.1, 2.2, 2.3 | Required | Apache MyFaces or Oracle Mojarra |
@@ -376,7 +376,7 @@ any 3rd part work incorporated are compatible with the PrimeFaces Licenses.
 | atmosphere | 2.4.6 | Optional |PrimeFaces Push |
 | barcode4j-light | 2.1 | Optional | Barcode |
 | qrgen | 1.4 | Optional | QR Code support for Barcode |
-```
+
 *Listed versions are tested and known to be working with PrimeFaces, other versions of these
 dependencies may also work but not tested.
 
@@ -13890,4 +13890,4 @@ Solution is to use the outputPanel as a placeHolder.
 <p:commandButton update="out" actionListener="#{bean.list}" />
 ```
 Note that you won’t need an outputPanel if commandButton has no update attribute specified, in
-this case parent form will be updated partially implicitly making an ou
+this case parent for
