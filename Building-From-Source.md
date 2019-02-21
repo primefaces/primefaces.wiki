@@ -33,7 +33,9 @@ Use `6_0` for 6.0 release, and so on.
 
 `mvn clean install -Prelease` will minimize resources, creates a javadoc jar and a sources jar.
 
-# Pre 7.0
+
+
+## Pre 7.0
 There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
 
 ## Build and Install maven-jsf-plugin before building PrimeFaces
