@@ -1,17 +1,5 @@
-PrimeFaces uses maven as the build tool. There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
-
+PrimeFaces uses maven as the build tool.
 The minimal Java Development Kit (JDK) version to build PrimeFaces is 8.
-
-## Build and Install maven-jsf-plugin (**not required anymore since 7.0!**)
-If you already have maven-jsf-plugin in your local maven repository you can skip this step.
-
-`git clone https://github.com/primefaces/maven-jsf-plugin.git`
-
-cd to the maven-jsf-plugin directory
-
-`cd maven-jsf-plugin`
-
-`mvn clean install`
 
 ## Building PrimeFaces 
 
@@ -44,6 +32,20 @@ Use `6_0` for 6.0 release, and so on.
 ### How to minimize resources?
 
 `mvn clean install -Prelease` will minimize resources, creates a javadoc jar and a sources jar.
+
+# Pre 7.0
+There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
+
+## Build and Install maven-jsf-plugin before building PrimeFaces
+If you already have maven-jsf-plugin in your local maven repository you can skip this step.
+
+`git clone https://github.com/primefaces/maven-jsf-plugin.git`
+
+cd to the maven-jsf-plugin directory
+
+`cd maven-jsf-plugin`
+
+`mvn clean install`
 
 ### Component Development
 PrimeFaces JSF plugin generates the necessary artifacts including component sources, faces-config.xml, and facelets taglib. Component developers only need to implement the Renderer classes of the components. Component metadata files are defined under src/main/resources-maven-jsf folder.
