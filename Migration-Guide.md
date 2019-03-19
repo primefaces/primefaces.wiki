@@ -3,7 +3,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 ## 7.0 to 7.1
 
 #### Breaking Changes
-* PrimeFaces is no only compatible with Java8+
+* PrimeFaces is now only compatible with Java8+
 
 ## 6.2 to 7.0
 
