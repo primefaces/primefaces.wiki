@@ -4,6 +4,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 #### Breaking Changes
 * PrimeFaces is now only compatible with Java8+
+* Removed long time deprecated image attribute on buttons
 
 ## 6.2 to 7.0
 
