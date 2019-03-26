@@ -14,7 +14,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Breaking Changes
 * Push has been removed. Please use the JSF2.3 socket or OmniFaces now.
 * Mobile has been removed in favor of responsive features.
-* `RequestContext` has been replaced by `PrimeFaces.current()`. `RequestContext` is still available as `PrimeRequestContext` but it should _NOT_ be used anymore by users.
+* `RequestContext` has been replaced by `PrimeFaces.current()`. `RequestContext` is still available as `PrimeRequestContext` but it's internal PrimeFaces API and should therefore be avoided to use.
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use `p:autoUpdate` instead.
 * OverlayPanel: `appendToBody` has been removed. Use `appendTo="@(body)"` instead.
 * Button/Link/MenuItem: the url/href attribute doesn't automatically prepend the contextPath anymore. Use the outcome attribute for referencing JSF views in the same application or manually prepend it via #{request.contextPath}.
