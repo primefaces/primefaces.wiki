@@ -7,7 +7,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Removed long time deprecated image attribute on buttons
 * p:component has been removed
 * p:widgetVar has been removed
-* Removed deprecated attrubutes on schedule
+* Removed deprecated attributes on schedule
 
 ## 6.2 to 7.0
 
