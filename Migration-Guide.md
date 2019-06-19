@@ -17,7 +17,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * `RequestContext` has been replaced by `PrimeFaces.current()`. `RequestContext` is still available as `PrimeRequestContext` but it's internal PrimeFaces API and should therefore be avoided to use.
 * autoUpdate attribute of outputPanel, fragment, messages and growl has been removed. Use `p:autoUpdate` instead.
 * OverlayPanel: `appendToBody` has been removed. Use `appendTo="@(body)"` instead.
-* Button/Link/MenuItem: the url/href attribute doesn't automatically prepend the contextPath anymore. Use the outcome attribute for referencing JSF views in the same application or manually prepend it via #{request.contextPath}.
+* Button/Link/MenuItem: The `url`/`href` attribute isn't automatically prepended by contextPath anymore. Use the `outcome` attribute for referencing JSF views in the same application or manually prepend `url`/`href` with #{request.contextPath}. See https://github.com/primefaces/primefaces/issues/3506.
 
 ### Others
 * Schedule: Schedule was updated to the newest FullCalender version and therefore some attributes are deprecated.
