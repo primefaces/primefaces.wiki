@@ -8,6 +8,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * p:component has been removed
 * p:widgetVar has been removed
 * Removed deprecated attributes on schedule
+* `FileUpload#fileUploadListener` has been renamed into `listener`
 
 ## 6.2 to 7.0
 
