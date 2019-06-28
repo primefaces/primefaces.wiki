@@ -11,7 +11,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * `FileUpload#fileUploadListener` has been renamed into `listener`
 * Menu: use of fluent API and remove unused class/methods 
   * `DefaultMenuColumn`, `DefaultMenuItem`, `DefaultSeparator` and `DefaultSubMenu` args constructors have been deprecated, use builder pattern instead (e.g `DefaultMenuItem#builder()`).
-  * `MenuModel#addElement` has been removed (since not used internally), add element using `MenuModel#getElements()` instead.
+  * `MenuModel#addElement` has been removed, add element using `MenuModel#getElements()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 
 ## 6.2 to 7.0
