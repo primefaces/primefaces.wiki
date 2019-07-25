@@ -9,7 +9,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Removed deprecated attributes on schedule
 * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
 * Menu: use of fluent API and remove unused class/methods
-  * Ease construction of your menu items using builders (e.g `DefaultMenuItem#builder()`) 
+  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`) 
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 * FileUpload: improve API
