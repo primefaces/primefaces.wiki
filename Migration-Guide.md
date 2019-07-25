@@ -5,12 +5,16 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Breaking Changes
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
-* p:component has been removed
-* p:widgetVar has been removed
+* JSF Functions `p:component` and `p:widgetVar` have been removed
 * Removed deprecated attributes on schedule
-* `FileUpload#fileUploadListener` has been renamed into `listener`
-* `MenuModel#addElement` has been removed, add element using `MenuModel#getElements()#add()` instead.
- * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
+* Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
+* Menu: use of fluent API and remove unused class/methods
+  * Ease construction of your menu items using builders (e.g `DefaultMenuItem#builder()`) 
+  * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()` instead.
+  * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
+* FileUpload: improve API
+  * `FileUpload#fileUploadListener` has been renamed into `listener`
+  * Use `SingleUploadedFile` instead of `UploadedFile`. In case of using multiple feature in a simple mode, use `MultipleUploadedFile` (see https://github.com/primefaces/primefaces/issues/4305 for more details)
 
 ## 6.2 to 7.0
 
