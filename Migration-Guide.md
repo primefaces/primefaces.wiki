@@ -15,6 +15,15 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * FileUpload: improve API
   * `FileUpload#fileUploadListener` has been renamed into `listener`
   * Use `SingleUploadedFile` instead of `UploadedFile`. In case of using multiple feature in a simple mode, use `MultipleUploadedFile` (see https://github.com/primefaces/primefaces/issues/4305 for more details)
+* DataExporter Changes (#4414)
+  * `CSVExporter` , `ExcelExporter` , `PDFExporter` & `XMLExporter` are now interface.
+  * Concreate implementation of datatable export has been moved to new package.
+    * `org.primefaces.component.export.CSVExporter`  -> `org.primefaces.component.datatable.export.DataTableCSVExporter`
+    * `org.primefaces.component.export.ExcelExporter`-> `org.primefaces.component.datatable.exportDataTableExcelExporter`
+    * `org.primefaces.component.export.PDFExporter`  -> `org.primefaces.component.datatable.exportDataTablePDFExporter`
+    * `org.primefaces.component.export.XMLExporter`  -> `org.primefaces.component.datatable.exportDataTableXMLExporter`
+    * `org.primefaces.component.ExporterFactory`     -> `org.primefaces.component.datatable.DataTableExporterFactory`
+
 
 ## 6.2 to 7.0
 
