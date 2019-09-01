@@ -23,6 +23,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
     * `org.primefaces.component.export.PDFExporter`  -> `org.primefaces.component.datatable.exportDataTablePDFExporter`
     * `org.primefaces.component.export.XMLExporter`  -> `org.primefaces.component.datatable.exportDataTableXMLExporter`
     * `org.primefaces.component.ExporterFactory`     -> `org.primefaces.component.datatable.DataTableExporterFactory`
+* Schedule (ScheduleEvent/DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
 
 
 ## 6.2 to 7.0
