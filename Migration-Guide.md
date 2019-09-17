@@ -24,6 +24,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
     * `org.primefaces.component.export.XMLExporter`  -> `org.primefaces.component.datatable.export.DataTableXMLExporter`
     * `org.primefaces.component.ExporterFactory`     -> `org.primefaces.component.datatable.DataTableExporterFactory`
 * Schedule (ScheduleEvent/DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
+* TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) it requires OWASP Sanitizer library by default but you can opt-out of using it by setting the attribute secure="false".
 
 
 ## 6.2 to 7.0
