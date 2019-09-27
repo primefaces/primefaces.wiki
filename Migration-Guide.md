@@ -14,7 +14,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 * FileUpload: improve API
   * `FileUpload#fileUploadListener` has been renamed into `listener`
-  * Use `SingleUploadedFile` instead of `UploadedFile`. In case of using multiple feature in a simple mode, use `MultipleUploadedFile` (see https://github.com/primefaces/primefaces/issues/4305 for more details)
+  * In case of using multiple feature in a simple mode, use `UploadedFiles` model to get all files in a single request.
 * DataExporter Changes (#4414)
   * `CSVExporter` , `ExcelExporter` , `PDFExporter` & `XMLExporter` are now interface.
   * Concreate implementation of datatable export has been moved to new package.
