@@ -15,14 +15,9 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * FileUpload: improve API
   * `FileUpload#fileUploadListener` has been renamed into `listener`
   * In case of using multiple feature in a simple mode, use `UploadedFiles` model to get all files in a single request.
-* DataExporter Changes (#4414)
-  * `CSVExporter` , `ExcelExporter` , `PDFExporter` & `XMLExporter` are now interface.
-  * Concreate implementation of datatable export has been moved to new package.
-    * `org.primefaces.component.export.CSVExporter`  -> `org.primefaces.component.datatable.export.DataTableCSVExporter`
-    * `org.primefaces.component.export.ExcelExporter`-> `org.primefaces.component.datatable.export.DataTableExcelExporter`
-    * `org.primefaces.component.export.PDFExporter`  -> `org.primefaces.component.datatable.export.DataTablePDFExporter`
-    * `org.primefaces.component.export.XMLExporter`  -> `org.primefaces.component.datatable.export.DataTableXMLExporter`
-    * `org.primefaces.component.ExporterFactory`     -> `org.primefaces.component.datatable.DataTableExporterFactory`
+* DataExporter: new API
+  * `Exporter` interface allows you to implement your own exporter using `exporter` attribute
+  * Removal of `repeat` attribute: used as a workaround in case of tables contained in an iterator component. No longer necerrary, instead, define every ids component you wish to export (without specifying component index)
 * Schedule (ScheduleEvent/DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute secure="false".
 
