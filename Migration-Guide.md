@@ -22,6 +22,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute secure="false".
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
+* `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 
 ## 6.2 to 7.0
 
