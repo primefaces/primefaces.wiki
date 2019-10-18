@@ -25,7 +25,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 #### Others
 * Menu: use of fluent API
-  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`) 
+  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
+  * TimeLine: TimeLine was updated to the newest vis-timeline version and therefore some attributes are deprecated. Please see the documentation for deprecations and new attributes available: https://primefaces.github.io/primefaces/7_1/#/components/timeline
 
 ## 6.2 to 7.0
 
