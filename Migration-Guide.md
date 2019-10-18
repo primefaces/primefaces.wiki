@@ -5,7 +5,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Breaking Changes
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
-* JSF Functions `p:component` and `p:widgetVar` have been removed
+* Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
 * Removed deprecated attributes on schedule
 * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
 * Menu
