@@ -8,9 +8,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * JSF Functions `p:component` and `p:widgetVar` have been removed
 * Removed deprecated attributes on schedule
 * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
-* Menu: use of fluent API and remove unused class/methods
-  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`) 
-  * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()` instead.
+* Menu
+  * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 * FileUpload: improve API
   * `FileUpload#fileUploadListener` has been renamed into `listener`
@@ -23,6 +22,10 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
 * `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
+
+### Others
+* Menu: use of fluent API
+  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`) 
 
 ## 6.2 to 7.0
 
