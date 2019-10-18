@@ -23,7 +23,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
 * `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 
-### Others
+#### Others
 * Menu: use of fluent API
   * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`) 
 
