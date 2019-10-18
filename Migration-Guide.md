@@ -26,7 +26,14 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Others
 * Menu: use of fluent API
   * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
-* TimeLine: TimeLine was updated to the newest vis-timeline version and therefore some attributes are deprecated. Please see the documentation for deprecations and new attributes available: https://primefaces.github.io/primefaces/7_1/#/components/timeline
+* TimeLine: TimeLine was updated to the newest vis-timeline version.
+  * TimelineEvent, TimelineGroup, TimelineModel, TimelineModificationEvent, TimelineSelectEvent now use generics.
+  * TimelineEvent has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
+  * TimelineGroup has now styleClass property similar to the one in TimelineEvent.
+  * Properties deprecated in favor of others: axisOnTop, groupsChangeable, groupsWidth, groupMinHeight, snapEvents, timeChangeable.
+  * Properties deprecated with NO replacement: dragAreaWith (use css classes instead), unselectable, groupsOnRight, animate, animateZoom, showButtonNew, showNavigation.
+  * New properties: maxHeight, orientationAxis, orientationItem, editableAdd, editableTime, editableGroup, editableRemove, editableOverrideItems, eventHorizontalMargin, eventVerticalMargin, groupStyle, snap, clickToUse.
+  * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
 
 ## 6.2 to 7.0
 
