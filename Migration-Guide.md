@@ -17,7 +17,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * DataExporter: new API
   * `org.primefaces.component.export.Exporter` interface allows you to implement your own exporter using `exporter` attribute
   * Removal of `repeat` attribute: used as a workaround in case of tables contained in an iterator component _(e.g `ui:repeat`, `p:tabView` etc.)_. No longer necessary, instead, define every ids component you wish to export (without specifying component index)
-* Schedule (ScheduleEvent/DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
+* Schedule (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
+* Timeline (eg TimelineEvent) uses java.time.LocalDateTime instead of java.util.Date
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute secure="false".
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
@@ -35,6 +36,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * New properties: maxHeight, orientationAxis, orientationItem, editableAdd, editableTime, editableGroup, editableRemove, editableOverrideItems, eventHorizontalMargin, eventVerticalMargin, groupStyle, snap, clickToUse.
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
 * Calendar and DatePicker offer built-in support for java.time.LocalDate, java.time.LocalDateTime and java.time.LocalTime (no converter needed anymore)
+* Many events (eg SelectEvent, UnselectEvent, RowEditEvent, CellEditEvent) now use generics
 
 ## 6.2 to 7.0
 
