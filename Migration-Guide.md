@@ -17,6 +17,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * DataExporter: new API
   * `org.primefaces.component.export.Exporter` interface allows you to implement your own exporter using `exporter` attribute
   * Removal of `repeat` attribute: used as a workaround in case of tables contained in an iterator component _(e.g `ui:repeat`, `p:tabView` etc.)_. No longer necessary, instead, define every ids component you wish to export (without specifying component index)
+  * Apache POI minimum version 4.1.1 to use Excel export
 * Schedule (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
 * Timeline (eg TimelineEvent) uses java.time.LocalDateTime instead of java.util.Date
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute secure="false".
