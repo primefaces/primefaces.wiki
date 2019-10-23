@@ -38,6 +38,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
 * Calendar and DatePicker offer built-in support for java.time.LocalDate, java.time.LocalDateTime and java.time.LocalTime (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, CellEditEvent) now use generics
+* Cropper: change libraries from JCrop to Cropper.js
 
 ## 6.2 to 7.0
 
