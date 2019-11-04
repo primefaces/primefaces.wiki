@@ -25,10 +25,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
 * `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 * InputNumber upgraded AutoNumeric plugin and `emptyValue="sign"` is now `emptyValue="always"`
-
-#### Others
-* Menu: use of fluent API
-  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
 * TimeLine: TimeLine was updated to the newest vis-timeline version.
   * TimelineEvent, TimelineGroup, TimelineModel, TimelineModificationEvent, TimelineSelectEvent now use generics.
   * TimelineEvent has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
@@ -37,6 +33,10 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Properties deprecated with NO replacement: dragAreaWith (use css classes instead), unselectable, groupsOnRight, animate, animateZoom, showButtonNew, showNavigation, browserTimeZone.
   * New properties: maxHeight, orientationAxis, orientationItem, editableAdd, editableTime, editableGroup, editableRemove, editableOverrideItems, eventHorizontalMargin, eventVerticalMargin, groupStyle, snap, clickToUse.
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
+
+#### Others
+* Menu: use of fluent API
+  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
 * Calendar and DatePicker offer built-in support for java.time.LocalDate, java.time.LocalDateTime and java.time.LocalTime (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, CellEditEvent) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
