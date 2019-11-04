@@ -6,7 +6,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
-* Removed deprecated attributes on schedule
 * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
 * Menu
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
@@ -34,6 +33,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
 * Schedule upgraded to FullCalendar 4.x
   * Events (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
+  * Removed deprecated attributes on schedule
   * Localization comes with FullCalendar; does not require/use PF-localization
   * New view-names (dayGridMonth, dayGridWeek, dayGridDay, timeGridWeek, timeGridDay, listYear, listMonth, listWeek, listDay); old ones are translated inside the Schedule-component
   * ScheduleEntryMoveEvent; new properties yearDelta and monthDelta
