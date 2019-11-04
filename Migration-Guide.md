@@ -18,14 +18,13 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `org.primefaces.component.export.Exporter` interface allows you to implement your own exporter using `exporter` attribute
   * Removal of `repeat` attribute: used as a workaround in case of tables contained in an iterator component _(e.g `ui:repeat`, `p:tabView` etc.)_. No longer necessary, instead, define every ids component you wish to export (without specifying component index)
   * Apache POI minimum version 4.1.1 to use Excel export
-* Schedule (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute secure="false".
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` constructor parameter of `DefaultStreamedContent`
 * `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 * InputNumber upgraded AutoNumeric plugin and `emptyValue="sign"` is now `emptyValue="always"`
 * TimeLine: TimeLine was updated to the newest vis-timeline version.
-  * Timeline (eg TimelineEvent) uses java.time.LocalDateTime instead of java.util.Date
+  * Events (eg TimelineEvent) uses java.time.LocalDateTime instead of java.util.Date
   * TimelineEvent, TimelineGroup, TimelineModel, TimelineModificationEvent, TimelineSelectEvent now use generics.
   * TimelineEvent has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
   * TimelineGroup has now styleClass property similar to the one in TimelineEvent.
@@ -33,6 +32,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Properties deprecated with NO replacement: dragAreaWith (use css classes instead), unselectable, groupsOnRight, animate, animateZoom, showButtonNew, showNavigation, browserTimeZone.
   * New properties: maxHeight, orientationAxis, orientationItem, editableAdd, editableTime, editableGroup, editableRemove, editableOverrideItems, eventHorizontalMargin, eventVerticalMargin, groupStyle, snap, clickToUse.
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
+* Schedule upgraded to FullCalendar 4.x
+  * Events (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
 
 #### Others
 * Menu: use of fluent API
