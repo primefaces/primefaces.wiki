@@ -34,6 +34,12 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
 * Schedule upgraded to FullCalendar 4.x
   * Events (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
+  * Localization comes with FullCalendar; does not require/use PF-localization
+  * New view-names (dayGridMonth, dayGridWeek, dayGridDay, timeGridWeek, timeGridDay, listYear, listMonth, listWeek, listDay); old ones are translated inside the Schedule-component
+  * ScheduleEntryMoveEvent; new properties yearDelta and monthDelta
+  * ScheduleEntryResizeEvent; new properties yearDelta and monthDelta; splitted properties between start and end (up to PF 7.0 only end)
+  * Property slotLabelFormat was removed (only available in commerical version of FullCalendar - see https://fullcalendar.io/docs/slotLabelFormat)
+  * ScheduleEvent; new properties groupId and overlapAllowed
 
 #### Others
 * Menu: use of fluent API
