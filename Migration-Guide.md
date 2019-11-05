@@ -11,6 +11,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 * FileUpload: improve API
+  * Models have been moved from `org.primefaces.model` to `org.primefaces.model.file`
   * `FileUpload#fileUploadListener` has been renamed into `listener`
   * In case of using multiple feature in a simple mode, use `UploadedFiles` model to get all files in a single request.
 * DataExporter: new API
