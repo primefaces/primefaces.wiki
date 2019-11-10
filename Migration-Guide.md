@@ -51,6 +51,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Calendar and DatePicker offer built-in support for java.time.LocalDate, java.time.LocalDateTime and java.time.LocalTime (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, CellEditEvent) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
+* PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
 
 ## 6.2 to 7.0
 
