@@ -22,34 +22,33 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute `secure="false"`.
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` parameter of `DefaultStreamedContent.Builder`
-* `p:watermark` has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
-* `p:inputNumber` has been upgraded to the newest AutoNumeric plugin
+* `p:watermark`has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
+* InputNumber: upgraded using [Autonumeric](http://autonumeric.org/)
   * `emptyValue`: `sign` is now `always`
   * `symbolPosition`: `prefix` is now `p`, `suffix` is now `s`
-* TimeLine: TimeLine was updated to the newest vis-timeline version.
-  * Events (eg TimelineEvent) uses java.time.LocalDateTime instead of java.util.Date
-  * TimelineEvent, TimelineGroup, TimelineModel, TimelineModificationEvent, TimelineSelectEvent now use generics.
-  * TimelineEvent has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
-  * TimelineGroup has now styleClass property similar to the one in TimelineEvent.
-  * Properties deprecated in favor of others: axisOnTop, groupsChangeable, groupsWidth, groupMinHeight, snapEvents, timeChangeable.
-  * Properties deprecated with NO replacement: dragAreaWith (use css classes instead), unselectable, groupsOnRight, animate, animateZoom, showButtonNew, showNavigation, browserTimeZone.
-  * New properties: maxHeight, orientationAxis, orientationItem, editableAdd, editableTime, editableGroup, editableRemove, editableOverrideItems, eventHorizontalMargin, eventVerticalMargin, groupStyle, snap, clickToUse.
-  * New extender property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in <p:chart> component.
+* TimeLine: updated to the newest [vis](https://visjs.org/) timeline version.
+  * `TimelineEvent` uses `java.time.LocalDateTime` instead of `java.util.Date`
+  * `TimelineEvent` has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
+  * `TimelineGroup` has now styleClass property similar to the one in TimelineEvent.
+  * Properties deprecated in favor of others: `axisOnTop`, `groupsChangeable`, `groupsWidth`, `groupMinHeight`, `snapEvents`, `timeChangeable`.
+  * Properties deprecated with NO replacement: `dragAreaWith` (use css classes instead), `unselectable`, `groupsOnRight`, `animate`, `animateZoom`, `showButtonNew`, `showNavigation`, `browserTimeZone`.
+  * New properties: `maxHeight`, `orientationAxis`, `orientationItem`, `editableAdd`, `editableTime`, `editableGroup`, `editableRemove`, `editableOverrideItems`, `eventHorizontalMargin`, `eventVerticalMargin`, `groupStyle`, `snap`, `clickToUse`.
+  * New `extender` property to specify a javascript function to extend configuration of vis.js timeline component similar to extender property in `<p:chart />` component.
 * Schedule upgraded to FullCalendar 4.x
-  * Events (eg ScheduleEvent, DefaultScheduleEvent) uses java.time.LocalDateTime instead of java.util.Date
-  * Removed deprecated attributes on schedule
-  * Localization comes with FullCalendar; does not require/use PF-localization
-  * New view-names (dayGridMonth, dayGridWeek, dayGridDay, timeGridWeek, timeGridDay, listYear, listMonth, listWeek, listDay); old ones are translated inside the Schedule-component
-  * ScheduleEntryMoveEvent; new properties yearDelta and monthDelta
-  * ScheduleEntryResizeEvent; new properties yearDelta and monthDelta; splitted properties between start and end (up to PF 7.0 only end)
-  * Property slotLabelFormat was removed (only available in commerical version of FullCalendar - see https://fullcalendar.io/docs/slotLabelFormat)
-  * ScheduleEvent; new properties groupId and overlapAllowed
+  * `ScheduleEvent` uses `java.time.LocalDateTime` instead of `java.util.Date`
+  * Removed deprecated attributes
+  * Localization comes with FullCalendar: does not require/use PF-localization
+  * New view names (`dayGridMonth`, `dayGridWeek`, `dayGridDay`, `timeGridWeek`, `timeGridDay`, `listYear`,` listMonth`, `listWeek`, `listDay`): old ones are translated by Schedule component
+  * `ScheduleEntryMoveEvent`: new properties `yearDelta` and `monthDelta`
+  * `ScheduleEntryResizeEvent`: new properties `yearDelta` and `monthDelta`: splitted properties between start and end (up to PF 7.0 only end)
+  * Property `slotLabelFormat` was removed (only available in commercial version of FullCalendar - see https://fullcalendar.io/docs/slotLabelFormat)
+  * `ScheduleEvent`: new properties `groupId` and `overlapAllowed`
 
 #### Others
 * Menu: use of fluent API
   * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
-* Calendar and DatePicker offer built-in support for java.time.LocalDate, java.time.LocalDateTime and java.time.LocalTime (no converter needed anymore)
-* Many events (eg SelectEvent, UnselectEvent, RowEditEvent, CellEditEvent) now use generics
+* Calendar and DatePicker offer built-in support for `java.time.LocalDate`, `java.time.LocalDateTime` and `java.time.LocalTime` (no converter needed anymore)
+* Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
 * PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
 * LazyDataModel: there are now 2 more `load` methods, which takes a `List<FilterMeta> filterMeta` instead of the old `Map<String, Object> filters`. LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore. Others may be removed in the future.
