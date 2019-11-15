@@ -52,7 +52,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Cropper: change libraries from JCrop to Cropper.js
 * PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
 * LazyDataModel: there are now 2 more `load` methods, which takes a `List<FilterMeta> filterMeta` instead of the old `Map<String, Object> filters`. LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore. Others may be removed in the future.
-* TimeLine & Schedule: TimelineEvent and DefaultScheduleEvent provide a builder for easy construction
+* TimeLine & Schedule: `TimelineEvent` and `DefaultScheduleEvent` provide a builder for easy construction
 
 ## 6.2 to 7.0
 
