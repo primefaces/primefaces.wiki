@@ -45,11 +45,11 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `ScheduleEvent`: new properties `groupId` and `overlapAllowed`
 
 #### Others
-* Fluent API
-  * Menu: Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
-  * Timeline: Ease construction of timeline events using builders (e.g `TimelineEvent#builder()`)
-  * Schedule: Ease construction of schedule events using builders (e.g `DefaultScheduleEvent#builder()`)
-  * All constructors with args are deprecated
+* Fluent builders
+  * Menu: Instanciate menu items using builders (e.g `DefaultMenuItem#builder()`)
+  * Timeline: Instanciate timeline events using builders (e.g `TimelineEvent#builder()`)
+  * Schedule: Instanciate schedule events using builders (e.g `DefaultScheduleEvent#builder()`)
+  * All constructors with arguments are deprecated
 * Calendar and DatePicker offer built-in support for `java.time.LocalDate`, `java.time.LocalDateTime` and `java.time.LocalTime` (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
