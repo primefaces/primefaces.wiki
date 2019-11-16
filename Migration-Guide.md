@@ -45,14 +45,16 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `ScheduleEvent`: new properties `groupId` and `overlapAllowed`
 
 #### Others
-* Menu: use of fluent API
-  * Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
+* Fluent API
+  * Menu: Ease construction of menu items using builders (e.g `DefaultMenuItem#builder()`)
+  * Timeline: Ease construction of timeline events using builders (e.g `TimelineEvent#builder()`)
+  * Schedule: Ease construction of schedule events using builders (e.g `DefaultScheduleEvent#builder()`)
+  * All constructors with args are deprecated
 * Calendar and DatePicker offer built-in support for `java.time.LocalDate`, `java.time.LocalDateTime` and `java.time.LocalTime` (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
 * PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
 * LazyDataModel: there are now 2 more `load` methods, which takes a `List<FilterMeta> filterMeta` instead of the old `Map<String, Object> filters`. LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore. Others may be removed in the future.
-* TimeLine & Schedule: `TimelineEvent` and `DefaultScheduleEvent` provide a builder for easy construction
 
 ## 6.2 to 7.0
 
