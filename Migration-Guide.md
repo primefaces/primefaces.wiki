@@ -7,6 +7,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
 * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
+* LazyDataModel: there are now 2 more `load` methods, which takes a `List<FilterMeta> filterMeta` instead of the old `Map<String, Object> filters`. LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore. Others may be removed in the future.
 * Menu
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
@@ -54,7 +55,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
 * PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
-* LazyDataModel: there are now 2 more `load` methods, which takes a `List<FilterMeta> filterMeta` instead of the old `Map<String, Object> filters`. LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore. Others may be removed in the future.
 
 ## 6.2 to 7.0
 
