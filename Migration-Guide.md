@@ -6,10 +6,11 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
-* Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
-* LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
-  * LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore, which is now abstract and must be implemented
-  * If you really only like to listen on the "single sort field" case, you can still overwrite the method with signature: `int first, int pageSize, String sortField, SortOrder sortOrder, List<FilterMeta> filterMeta` 
+* DataTable refactorings
+  * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
+  * LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
+    * LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore, which is now abstract and must be implemented
+    * If you really only like to listen on the "single sort field" case, you can still overwrite the method with signature: `int first, int pageSize, String sortField, SortOrder sortOrder, List<FilterMeta> filterMeta` 
 * Menu
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
