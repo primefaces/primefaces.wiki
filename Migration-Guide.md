@@ -8,6 +8,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
 * DataTable refactorings
   * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
+  * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterMeta` / setFilterMeta`
+  * FilterEvent: `getFilters` has been removed in favor of `getFilterMeta`
   * LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
     * LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore, which is now abstract and must be implemented
     * If you really only like to listen on the "single sort field" case, you can still overwrite the method with signature: `int first, int pageSize, String sortField, SortOrder sortOrder, List<FilterMeta> filterMeta` 
