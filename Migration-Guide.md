@@ -6,7 +6,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
-* DataTable refactorings
+* DataTable
   * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
   * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterMeta` / setFilterMeta`
   * FilterEvent: `getFilters` has been removed in favor of `getFilterMeta`
