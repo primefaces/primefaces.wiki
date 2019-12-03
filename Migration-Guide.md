@@ -57,6 +57,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Menu: Instanciate menu items using builders (e.g `DefaultMenuItem#builder()`)
   * Timeline: Instanciate timeline events using builders (e.g `TimelineEvent#builder()`)
   * Schedule: Instanciate schedule events using builders (e.g `DefaultScheduleEvent#builder()`)
+  * DefaultStreamedContent: Instanciate DefaultStreamedContent using builders (e.g `DefaultStreamedContent#builder()`)
   * All constructors with arguments are deprecated
 * Calendar and DatePicker offer built-in support for `java.time.LocalDate`, `java.time.LocalDateTime` and `java.time.LocalTime` (no converter needed anymore)
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
