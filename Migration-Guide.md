@@ -6,7 +6,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
-* StreamedContent API:
+* StreamedContent API
   * `DefaultStreamedContent`: Constructors and setters have been deprecated in favor of `DefaultStreamedContent.Builder`
   * `ByteArrayContent` has been removed in favor of `DefaultStreamedContent.Builder#stream(() -> new ByteArrayInputStream(...))`
   * `LazyDefaultStreamedContent` has been removed, instead use `DefaultStreamedContent` with a `Supplier` which will always "lazy-creates" the InputStream: `DefaultStreamedContent.Builder#stream(() -> new FileInputStream(...))`
@@ -21,13 +21,13 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Menu
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
-* FileUpload: improve API
+* FileUpload API
   * Models have been moved from `org.primefaces.model` to `org.primefaces.model.file`
   * `UploadedFile#getContents` has been renamed to `getContent`
   * `UploadedFile#getInputstream` has been renamed to `getInputStream`
   * `FileUpload#fileUploadListener` has been renamed into `listener`
   * In case of using multiple feature in a simple mode, use `UploadedFiles` model to get all files in a single request.
-* DataExporter: new API
+* DataExporter API
   * `org.primefaces.component.export.Exporter` interface allows you to implement your own exporter using `exporter` attribute
   * Removal of `repeat` attribute: used as a workaround in case of tables contained in an iterator component _(e.g `ui:repeat`, `p:tabView` etc.)_. No longer necessary, instead, define every ids component you wish to export (without specifying component index)
   * Apache POI minimum version 4.1.1 to use Excel export
