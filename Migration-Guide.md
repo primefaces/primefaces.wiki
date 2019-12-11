@@ -7,7 +7,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
 * `DefaultStreamedContent` / `LazyDefaultStreamedContent`
-  * `DefaultStreamedContent`: Constructors and setters has been deprecated in favor of `DefaultStreamedContent.Builder#stream()`
+  * `DefaultStreamedContent`: Constructors and setters has been deprecated in favor of `DefaultStreamedContent.Builder`
   * `ByteArrayContent` has ben removed in favor of `DefaultStreamedContent.Builder#stream(() -> new ByteArrayInputStream(....))`
   * `LazyDefaultStreamedContent` has ben removed in favor of a supplier lambda, which lazy creates the InputStream: `DefaultStreamedContent.Builder#stream(() -> new FileInputStream(....))`
 * DataTable
