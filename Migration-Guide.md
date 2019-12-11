@@ -6,7 +6,10 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
 * Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
-* `ByteArrayInputStream` has ben removed in favor of `DefaultStreamedContent.Builder#stream()`
+* `DefaultStreamedContent` / `LazyDefaultStreamedContent`
+  * `DefaultStreamedContent`: Constructors and setters has been deprecated in favor of `DefaultStreamedContent.Builder#stream()`
+  * `ByteArrayContent` has ben removed in favor of `DefaultStreamedContent.Builder#stream(() -> new ByteArrayInputStream(....))`
+  * `LazyDefaultStreamedContent` has ben removed in favor of a supplier lambda, which lazy creates the InputStream: `DefaultStreamedContent.Builder#stream(() -> new FileInputStream(....))`
 * DataTable
   * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
   * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterMeta` / `setFilterMeta`
@@ -30,7 +33,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Apache POI minimum version 4.1.1 to use Excel export
 * TextEditor for security reasons (https://github.com/primefaces/primefaces/issues/5163) now requires the OWASP Sanitizer library by default but you can choose to opt-out of using the library by setting the attribute `secure="false"`.
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
-* `LazyDefaultStreamedContent` has been removed in favor of the `Supplier<InputStream>` parameter of `DefaultStreamedContent.Builder`
 * `p:watermark`has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 * InputNumber: upgraded using [Autonumeric](http://autonumeric.org/)
   * `emptyValue`: `sign` is now `always`
