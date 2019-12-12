@@ -16,7 +16,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
     * `LazyDataModel#load` signatures has been changed; sortBy is not a Map instead of List, filterBy Map value is not a `FilterMeta` object instead the filter value.
 * Menu
-  * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
 * FileUpload API
   * Models have been moved from `org.primefaces.model` to `org.primefaces.model.file`
@@ -64,6 +63,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Many events (eg SelectEvent, UnselectEvent, RowEditEvent, etc.) now use generics
 * Cropper: change libraries from JCrop to Cropper.js
 * PanelGrid: new layout="flex" based on PrimeFlex/FlexGrid
+* Menu
+  * `MenuModel#addElement()` has been deprecated, add element using `MenuModel#getElements()#add()` instead.
 
 ## 6.2 to 7.0
 
