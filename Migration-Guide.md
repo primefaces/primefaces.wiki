@@ -12,8 +12,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `LazyDefaultStreamedContent` has been removed, instead use `DefaultStreamedContent` with a `Supplier` which will always "lazy-creates" the InputStream: `DefaultStreamedContent.Builder#stream(() -> new FileInputStream(...))`
 * DataTable
   * Methods `PrimeFaces#clearTableStates()` and `PrimeFaces#clearDataListStates()` have been deprecated in favor of `PrimeFaces#multiViewState()`
-  * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterMeta` / `setFilterMeta`
-  * DataTable: `filterBy` attribute has been removed; use `filterMeta`
+  * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterBy` / `setFilterBy`
   * LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
     * `LazyDataModel#load` signatures has been changed; sortBy is not a Map instead of List, filterBy Map value is not a `FilterMeta` object instead the filter value.
 * Menu
