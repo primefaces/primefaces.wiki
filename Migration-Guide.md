@@ -15,8 +15,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * DataTable: `getFilters` / `setFilters` has been removed in favor of `getFilterMeta` / `setFilterMeta`
   * DataTable: `filterBy` attribute has been removed; use `filterMeta`
   * LazyDataModel: the `load` methods, now takes a `List<FilterMeta> filterMeta` instead of the a `Map<String, Object> filters`
-    * LazyDataModel implementations should only implement the method with signature (`int first, int pageSize, List<SortMeta> sortMeta, List<FilterMeta> filterMeta`) anymore, which is now abstract and must be implemented
-    * If you really only like to listen on the "single sort field" case, you can still overwrite the method with signature: `int first, int pageSize, String sortField, SortOrder sortOrder, List<FilterMeta> filterMeta` 
+    * `LazyDataModel#load` signatures has been changed; sortBy is not a Map instead of List, filterBy Map value is not a `FilterMeta` object instead the filter value.
 * Menu
   * `MenuModel#addElement()` has been removed, add element using `MenuModel#getElements()#add()` instead.
   * `DynamicMenuModel` has been removed, use `BaseMenuModel` instead.
