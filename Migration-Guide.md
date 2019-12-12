@@ -5,7 +5,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Breaking Changes
 * PrimeFaces is now only compatible with Java8+
 * Removed long time deprecated image attribute on buttons
-* Deprecated Facelet functions `p:component` and `p:widgetVar` have been removed
+* Facelet function `p:component` has been removed in favor of: `p:resolveFirstComponentWithId('myId', view).clientId`
+* Facelet function `p:widgetVar` have been removed in favor of: `p:resolveWidgetVar('myTable', view)`
 * StreamedContent API
   * `DefaultStreamedContent`: Constructors and setters have been deprecated in favor of `DefaultStreamedContent.Builder`
   * `ByteArrayContent` has been removed in favor of `DefaultStreamedContent.Builder#stream(() -> new ByteArrayInputStream(...))`
