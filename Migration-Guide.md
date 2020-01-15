@@ -33,6 +33,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * InputNumber: upgraded using [Autonumeric](http://autonumeric.org/)
   * `emptyValue`: `sign` is now `always`
   * `symbolPosition`: `prefix` is now `p`, `suffix` is now `s`
+  * `decimalPlaces`: now defaults to 2
 * TimeLine: updated to the newest [vis](https://visjs.org/) timeline version.
   * `TimelineEvent` uses `java.time.LocalDateTime` instead of `java.util.Date`
   * `TimelineEvent` has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
