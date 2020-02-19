@@ -104,10 +104,10 @@ PrimeFaces.locales ['en_US'] = {
 
 ```js
 PrimeFaces.locales ['ar'] = {
-    closeText: 'إغلق',
-    prevText: 'إلى الخلف',
-    nextText: 'إلى الأمام',
-    currentText: 'بداية',
+    closeText: 'إغلاق',
+    prevText: 'السابق',
+    nextText: 'التالي',
+    currentText: 'الحالي',
     monthNames: ['ديسمبر', 'نوفمبر', 'أكتوبر', 'سبتمبر', 'أغسطس', 'يوليو', 'يونيو', 'مايو', 'ابريل', 'مارس', 'فبراير', 'يناير' ],
     monthNamesShort: ['ديسمبر', 'نوفمبر', 'أكتوبر', 'سبتمبر', 'أغسطس', 'يوليو', 'يونيو', 'مايو', 'ابريل', 'مارس', 'فبراير', 'يناير' ],
     dayNames: ['يوم الأحد‎', 'يوم الإثنين‎', 'يوم الثلاثاء‎', '‏يوم الأَرْبعاء‎', '‏يوم الخَمِيس‎', 'يوم الجُمْعَة‎‎', 'يوم السَّبْت'],
@@ -115,7 +115,7 @@ PrimeFaces.locales ['ar'] = {
     dayNamesMin: ['الأحد‎', 'الإثنين‎', 'الثلاثاء‎', 'الأَرْبعاء‎', 'الخَمِيس‎', 'الجُمْعَة‎‎', 'السَّبْت'],
     weekHeader: 'الأسبوع',
     firstDay: 1,
-    isRTL: false,
+    isRTL: true,
     showMonthAfterYear: false,
     yearSuffix:'' ,
     timeOnlyTitle: 'الوقت فقط' ,
