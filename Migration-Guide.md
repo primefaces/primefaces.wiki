@@ -1,5 +1,11 @@
 This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
+## 8.0 to 9.0
+
+#### Breaking Changes
+
+* Dock: re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
+
 ## 7.0 to 8.0
 
 #### Breaking Changes
