@@ -6,7 +6,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 * Dock: re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
 * FileUpload
-  * Attribut performVirusScan has been renamed to virusScan
+  * Attribut `performVirusScan` has been renamed to `virusScan`
+  * `VirusScanner#performVirusScan(InputStream in)` has been refactored into `VirusScanner#scan(UploadedFile file)`
 
 
 ## 7.0 to 8.0
