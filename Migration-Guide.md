@@ -42,9 +42,9 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * InputMask for security reasons (https://github.com/primefaces/primefaces/issues/5105) validates the mask used on the server side. If you would like to disable that set validateMask="false".  Especially if you use a custom mask with `$.mask.definitions` for example: https://github.com/primefaces/primefaces/issues/3234#issuecomment-361221532 
 * `p:watermark`has been reimplemented with a simple HTML placeholder attribute. Therefore `PrimeFaces.cleanWatermarks()` and `PrimeFaces.showWatermarks()` has been removed.
 * InputNumber: upgraded using [Autonumeric](http://autonumeric.org/)
-  * `emptyValue`: `sign` is now `always`
-  * `symbolPosition`: `prefix` is now `p`, `suffix` is now `s`
-  * `decimalPlaces`: now defaults to 2
+  * `emptyValue`: `sign` is now `always`. Default value is `focus`
+  * `symbolPosition`: `prefix` is now `p`, `suffix` is now `s` default is `p`
+  * `decimalPlaces`: now defaults to 2. If value is Integer/Long/Short number defaults to 0.
 * TimeLine: updated to the newest [vis](https://visjs.org/) timeline version.
   * `TimelineEvent` uses `java.time.LocalDateTime` instead of `java.util.Date`
   * `TimelineEvent` has now 3 more properties to fine tunning editable: editableTime, editableGroup and editableRemove.
