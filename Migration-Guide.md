@@ -5,6 +5,9 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### Breaking Changes
 
 * Dock: re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
+* Dashboard
+  * `disabled` attribute has been renamed into `reordering` for reordering panels
+  * `disabled` attribute is now like all other disabled attributes to disable the component
 * FileUpload
   * `FileUpload#fileUploadListener` attribute has been renamed into `listener`
   * `FileUpload#performVirusScan` attribute has been renamed into `virusScan`
