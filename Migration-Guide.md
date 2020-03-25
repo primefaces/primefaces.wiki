@@ -13,7 +13,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `FileUpload#performVirusScan` attribute has been renamed into `virusScan`
   * `VirusScanner#performVirusScan(InputStream in)` has been refactored into `VirusScanner#scan(UploadedFile file)`
 * ChartJS
-  * `offset` for Bar charts is no longer `true` by default see: https://github.com/primefaces/primefaces/issues/5726
+  * `offset` for Bar charts is no longer `true` by default see: (https://github.com/primefaces/primefaces/issues/5726)
 
 
 ## 7.0 to 8.0
