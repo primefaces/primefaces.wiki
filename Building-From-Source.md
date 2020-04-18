@@ -41,7 +41,7 @@ If you made a change in a JavaScript file, you need to make sure you also update
 
 This will create the type declaration file and the API docs in `target/type-declaration/jsdocs`. Open the `target/type-declaration/jsdocs/index.html` in a browser to preview your changes. (Please note that the search bar to the top will not work unless you start a local web server.)
 
-See the [JavaScript API docs readme](../../blob/master/src/main/type-definitions/README.md) for more details.
+See the [JavaScript API docs readme](../blob/master/src/main/type-definitions/README.md) for more details.
 
 ## Pre 7.0
 There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
