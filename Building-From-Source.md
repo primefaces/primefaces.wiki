@@ -31,9 +31,17 @@ Use `6_0` for 6.0 release, and so on.
 
 ### How to minimize resources?
 
-`mvn clean install -Prelease` will minimize resources, creates a javadoc jar and a sources jar.
+`mvn clean install -Prelease` will minimize resources, and create a javadoc jar as well as a sources jar. It will also create the JavaScript API docs in the `docs/jsdocs` directory.
 
+### How to test the JavaScript API docs? (since 9.0)
 
+If you made a change in a JavaScript file, you need to make sure you also updated the doc comments properly. Otherwise, the travis CI build will fail when you make a pull request. To check whether you made a mistake, run the following command:
+
+`mvn clean install -Pjsdoc`
+
+This will create the type declaration file and the API docs in `target/type-declaration/jsdocs`. Open the `target/type-declaration/jsdocs/index.html` in a browser to preview your changes. (Please note that the search bar to the top will not work unless you start a local web server.)
+
+See the [JavaScript API docs readme](../../blob/master/src/main/type-definitions/README.md) for more details.
 
 ## Pre 7.0
 There's a custom maven plugin to generate jsf artifacts. To begin you might need to check out and build PrimeFaces maven-jsf-plugin in case the version used is not available in Prime Repository. 
