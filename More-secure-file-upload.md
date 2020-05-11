@@ -1,1 +1,0 @@
-_This wiki page has been moved to the [docs](https://github.com/primefaces/primefaces/blob/master/docs/7_0/components/fileupload.md)._
