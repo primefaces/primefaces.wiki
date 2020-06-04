@@ -68,6 +68,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Property `slotLabelFormat` was removed (only available in commercial version of FullCalendar - see https://fullcalendar.io/docs/slotLabelFormat)
   * `ScheduleEvent`: new properties `groupId` and `overlapAllowed`
 * Calendar and DatePicker: Without a value-binding it converts OOTB to java `java.time.LocalDate`. (up to PrimeFaces 7.0:  `java.util.Date`) This may be relevant when you use Calendar or DatePicker as a filter for eg DataTable. You can add something like `<f:convertDateTime type="date" />` to your Calendar or DatePicker to get a java.util.Date.
+* `org.primefaces.json` has been moved to `org.primefaces.shaded.json`
 
 #### Others
 * Fluent builders
