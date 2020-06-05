@@ -9,7 +9,6 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `disabled` attribute has been renamed into `reordering` for reordering panels
   * `disabled` attribute is now like all other disabled attributes to disable the component
 * FileUpload
-  * `FileUpload#fileUploadListener` attribute has been renamed into `listener`
   * `FileUpload#performVirusScan` attribute has been renamed into `virusScan`
   * `VirusScanner#performVirusScan(InputStream in)` has been refactored into `VirusScanner#scan(UploadedFile file)`
 * ChartJS
