@@ -13,6 +13,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `VirusScanner#performVirusScan(InputStream in)` has been refactored into `VirusScanner#scan(UploadedFile file)`
 * ChartJS
   * `offset` for Bar charts is no longer `true` by default see: (https://github.com/primefaces/primefaces/issues/5726)
+* Cache
+  * HazelCast now requires version 4.X see: (https://github.com/primefaces/primefaces/issues/5989)
 
 
 ## 7.0 to 8.0
