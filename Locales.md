@@ -1085,7 +1085,7 @@ PrimeFaces.locales['es'] = {
 };
 ```
 
-### Swedish
+### Swedish
 
 ```js
 PrimeFaces.locales ['sv_SE'] = {
@@ -1116,7 +1116,7 @@ PrimeFaces.locales ['sv_SE'] = {
 };
 ```
 
-### Traditional Chinese
+### Traditional Chinese
 
 ```js
 PrimeFaces.locales['zh_TW'] = {
@@ -1147,7 +1147,7 @@ PrimeFaces.locales['zh_TW'] = {
 };
 ```
 
-### Turkish
+### Turkish
 
 ```js
 PrimeFaces.locales['tr'] = {
@@ -1178,7 +1178,7 @@ PrimeFaces.locales['tr'] = {
 };
 ```
 
-### Vietnamese
+### Vietnamese
 
 ```js
 PrimeFaces.locales['vi'] = {
