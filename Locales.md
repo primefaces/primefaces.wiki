@@ -954,7 +954,7 @@ PrimeFaces.locales ['sk'] = {
 };
 ```
 
-### Slovenian
+### Slovenian
 
 ```js
 PrimeFaces.locales ['sl'] = {
