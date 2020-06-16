@@ -17,7 +17,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Cache
   * HazelCast now requires version 4.X see: (https://github.com/primefaces/primefaces/issues/5989)
 * Themes
-  * Removed Aristo theme and made `nova-light` the default theme
+  * Removed `aristo` theme and made `nova-light` the default theme
 
 ## 7.0 to 8.0
 
