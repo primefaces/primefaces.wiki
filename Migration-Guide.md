@@ -4,7 +4,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 #### Breaking Changes
 
-* Dock: re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
+* Dock
+  * Re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
 * Dashboard
   * `disabled` attribute has been renamed into `reordering` for reordering panels
   * `disabled` attribute is now like all other disabled attributes to disable the component
@@ -15,7 +16,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `offset` for Bar charts is no longer `true` by default see: (https://github.com/primefaces/primefaces/issues/5726)
 * Cache
   * HazelCast now requires version 4.X see: (https://github.com/primefaces/primefaces/issues/5989)
-
+* Themes
+  * Removed Aristo theme and made `nova-light` the default theme
 
 ## 7.0 to 8.0
 
