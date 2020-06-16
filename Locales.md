@@ -30,6 +30,8 @@ PrimeFaces.locales ['en_US'] = {
     week: 'week',
     day: 'Day',
     allDayText: 'All Day',
+    today: 'Today',
+    clear: 'Clear',
     messages: {  //optional for Client Side Validation
         'javax.faces.component.UIInput.REQUIRED': '{0}: Validation Error: Value is required.',
         'javax.faces.converter.IntegerConverter.INTEGER': '{2}: \'{0}\' must be a number consisting of one or more digits.',
