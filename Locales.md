@@ -102,7 +102,7 @@ PrimeFaces.locales ['en_US'] = {
 };
 ```
 
-### Arabic
+### Arabic
 
 ```js
 PrimeFaces.locales ['ar'] = {
@@ -133,7 +133,7 @@ PrimeFaces.locales ['ar'] = {
 };
 ```
 
-### Brazilian Portuguese
+### Brazilian Portuguese
 
 ```js
 PrimeFaces.locales ['pt_BR'] = {
@@ -325,7 +325,7 @@ PrimeFaces.locales ['cs_CZ'] = {
 };
 ```
 
-### Dutch
+### Dutch
 
 ```js
 PrimeFaces.locales['nl'] = {
@@ -356,7 +356,7 @@ PrimeFaces.locales['nl'] = {
 };
 ```
 
-### French
+### French
 
 ```js
 PrimeFaces.locales ['fr'] = {
@@ -612,7 +612,7 @@ PrimeFaces.locales['el'] = {
 };
 ```
 
-### Hebrew
+### Hebrew
 
 ```js
 PrimeFaces.locales ['he'] = {
@@ -645,7 +645,7 @@ PrimeFaces.locales ['he'] = {
 };
 ```
 
-### Hungarian
+### Hungarian
 
 ```js
 PrimeFaces.locales['hu']= {
@@ -676,7 +676,7 @@ PrimeFaces.locales['hu']= {
 };
 ```
 
-### Italian
+### Italian
 
 ```js
 PrimeFaces.locales ['it'] = {
@@ -737,7 +737,7 @@ PrimeFaces.locales['lv'] = {
 };
 ```
 
-### Polish
+### Polish
 
 ```js
 PrimeFaces.locales['pl'] = {
@@ -799,7 +799,7 @@ PrimeFaces.locales['pt-pt'] = {
 };
 ```
 
-### Romanian
+### Romanian
 
 ```js
 PrimeFaces.locales ['ro'] = {
@@ -1012,6 +1012,8 @@ PrimeFaces.locales['es'] = {
     month: 'Mes',
     week: 'Semana',
     day: 'Día',
+    today: 'Hoy',
+    clear: 'Claro',
     allDayText : 'Todo el día',
     messages: {  //optional for Client Side Validation
         'javax.faces.component.UIInput.REQUIRED': '{0}: Error de validación: se necesita un valor.',
