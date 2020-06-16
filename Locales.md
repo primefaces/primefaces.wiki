@@ -830,7 +830,7 @@ PrimeFaces.locales ['ro'] = {
 };
 ```
 
-### Russian
+### Russian
 
 ```js
 PrimeFaces.locales ['ru'] = {
@@ -861,7 +861,7 @@ PrimeFaces.locales ['ru'] = {
 };
 ```
 
-### Serbian
+### Serbian
 
 ```js
 PrimeFaces.locales ['sr'] = {
@@ -892,7 +892,7 @@ PrimeFaces.locales ['sr'] = {
 };
 ```
 
-### Simplified Chinese
+### Simplified Chinese
 
 ```js
 PrimeFaces.locales['zh_CN'] = {
@@ -923,7 +923,7 @@ PrimeFaces.locales['zh_CN'] = {
 };
 ```
 
-### Slovak
+### Slovak
 
 ```js
 PrimeFaces.locales ['sk'] = {
