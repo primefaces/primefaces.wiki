@@ -16,6 +16,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `offset` for Bar charts is no longer `true` by default see: (https://github.com/primefaces/primefaces/issues/5726)
 * Themes
   * Removed `aristo` theme and made `nova-light` the default theme
+* InputMask
+  * Optional section of mask no longer starts with `?` but must be wrapped in `[` and `]`.
 
 #### Others
 * Cache
