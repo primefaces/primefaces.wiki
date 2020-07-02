@@ -766,7 +766,14 @@ PrimeFaces.locales['pl'] = {
     month: 'Miesiąc',
     week: 'Tydzień',
     day: 'Dzień',
-    allDayText : 'Cały dzień'
+    allDayText : 'Cały dzień',
+    aria: {
+        'paginator.PAGE': 'Strona {0}',
+        'calendar.BUTTON': 'Pokaż kalendarz',
+        'datatable.sort.ASC': 'Kliknij aby posortować kolumny rosnąco',
+        'datatable.sort.DESC': 'Kliknij aby posortować kolumny malejąco',
+        'columntoggler.CLOSE': 'Zamknij'
+    }
 };
 ```
 
