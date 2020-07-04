@@ -18,12 +18,18 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * Removed `aristo` theme and made `nova-light` the default theme
 * InputMask
   * Optional section of mask no longer starts with `?` but must be wrapped in `[` and `]`.
+* Schedule
+  * The JavaScript library (FullCalendar) was updated to version 5. It uses a different DOM structure with potentially new or changed CSS style classes. Check if your custom CSS for the schedule still applies if you have any.
+  * If you are using a custom `extender` function, check your JavaScript code: Many FullCalendar settings have been renamed or changed - see the FullCalendar upgrade guide at https://fullcalendar.io/docs/upgrading-from-v4
 
 #### Others
 * Cache
   * HazelCast now requires version 4.X see: (https://github.com/primefaces/primefaces/issues/5989)
 * Exporter
   * PDF lib has been switched from iText to Libre OpenPDF: (https://github.com/primefaces/primefaces/issues/5749)
+* Schedule
+  * The schedule component has two properties `resizable` and `draggable` that were supposed to be used as the default for all events. Before  9.0, however, these two properties did not have any effect, as they were always overwritten by the `ScheduleEvent#isEditable` property. To remedy this, the `ScheduleEvent` interface now contains two new methods `ScheduleEvent#isResizable` and `ScheduleEvent#isDraggable` that should be used instead of the deprecated `ScheduleEvent#isEditable`. _Please note that these two methods may return null_, to indicate that they do not overwrite the default setting of the schedule. Likewise, the builder has `DefaultScheduleEvent.Builder#resizable` and `DefaultScheduleEvent.Builder#draggable`.
+  * The event properties `resizable` and `draggable` default to `null`, and the schedule properties defaults to `true`. This means that, like previously, events are editable by default. 
 
 ## 7.0 to 8.0
 
