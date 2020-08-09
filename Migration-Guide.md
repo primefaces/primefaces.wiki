@@ -32,7 +32,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * The event properties `resizable` and `draggable` default to `null`, and the schedule properties defaults to `true`. This means that, like previously, events are editable by default. 
 * Client-Side-Validation 
   * `PrimeFaces.util.ValidationContext` now is `PrimeFaces.validation.ValidationContext`
-  * `PrimeFaces.validation.ValidationContext` is now a a real "context object" and util methods has been moved to `PrimeFaces.validation.Utils`
+  * `PrimeFaces.validation.ValidationContext` is now a a real "context object" and most util methods has been moved to `PrimeFaces.validation.Utils`
 
 #### New Features
 * FileUpload
