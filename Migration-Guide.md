@@ -28,8 +28,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Client-Side-Validation 
   * `PrimeFaces.util.ValidationContext` now is `PrimeFaces.validation.ValidationContext`
   * `PrimeFaces.validation.ValidationContext` is now a a real "context object" and most util methods has been moved to `PrimeFaces.validation.Utils`
-* EL functions
-  * `p:resolveWidgetVar` now returns the widget var name only, instead of `PF('widgetVarName')`.
+* Facelet function `p:resolveWidgetVar` now returns the widget var name only, instead of `PF('widgetVarName')`.
 
 #### Others
 * Cache
