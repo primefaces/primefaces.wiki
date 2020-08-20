@@ -39,6 +39,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * The schedule component has two properties `resizable` and `draggable` that were supposed to be used as the default for all events. Before  9.0, however, these two properties did not have any effect, as they were always overwritten by the `ScheduleEvent#isEditable` property. To remedy this, the `ScheduleEvent` interface now contains two new methods `ScheduleEvent#isResizable` and `ScheduleEvent#isDraggable` that should be used instead of the deprecated `ScheduleEvent#isEditable`. _Please note that these two methods may return null_, to indicate that they do not overwrite the default setting of the schedule. Likewise, the builder has `DefaultScheduleEvent.Builder#resizable` and `DefaultScheduleEvent.Builder#draggable`.
   * The event properties `resizable` and `draggable` default to `null`, and the schedule properties defaults to `true`. This means that, like previously, events are editable by default. 
 * DataTable, DataView, DataList and DataGrid detect lazy-attribute automatically based on value-binding to LazyDataModel. So no need to set this explicit anymore.
+* DatePicker: showTime is detected automatically based on value-binding to LocalDateTime. timeOnly is detected automatically based on value-binding to LocalTime. In this usecases you don´t need to set this attributes explicit when you are happy with this default-behaviour.
 
 #### New Features
 * FileUpload
