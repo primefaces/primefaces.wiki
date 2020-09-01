@@ -55,6 +55,9 @@ About the code you contribute
   - All your code should be easy to read and understand by a human.
   - There should be no compilation warnings at all.
 
+### Performance guidelines:
+  - Use index-loop instead of for-each over ArrayLists (see https://issues.apache.org/jira/browse/MYFACES-3130)
+
 ### Detailed Java code quality standards:
   
   - All your code should compile and run in **Java 8**.
