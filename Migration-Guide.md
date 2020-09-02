@@ -40,6 +40,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * The event properties `resizable` and `draggable` default to `null`, and the schedule properties defaults to `true`. This means that, like previously, events are editable by default. 
 * DataTable, DataView, DataList and DataGrid detect lazy-attribute automatically based on value-binding to LazyDataModel. So no need to set this explicit anymore.
 * DatePicker: showTime is detected automatically based on value-binding to LocalDateTime. timeOnly is detected automatically based on value-binding to LocalTime. In this usecases you don´t need to set this attributes explicit when you are happy with this default-behaviour.
+* p:fileDownload: p:commandButton ajax="false" is not required anymore (ajax is now supported for p:fileDownload)
 
 #### New Features
 * FileUpload
