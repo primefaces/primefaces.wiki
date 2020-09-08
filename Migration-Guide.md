@@ -6,6 +6,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 
 * Dock
   * Re-implemented using CSS. Deprecated props `itemWidth, maxWidth, proximity` for CSS instead. (https://primefaces.github.io/primefaces/9_0/#/components/dock)
+* Diagram
+  * `paintStyle` has changed from `setPaintStyle("{strokeStyle:'#98AFC7',fillStyle:'#5C738B',lineWidth:3}")` to `setPaintStyle("{stroke:'#98AFC7',fill:'#5C738B',strokeWidth:3}")`
 * Dashboard
   * `disabled` attribute has been renamed into `reordering` for reordering panels
   * `disabled` attribute is now like all other disabled attributes to disable the component
