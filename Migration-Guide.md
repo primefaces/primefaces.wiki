@@ -97,7 +97,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Schedule upgraded to FullCalendar 4.x
   * `ScheduleEvent` uses `java.time.LocalDateTime` instead of `java.util.Date`
   * Removed deprecated attributes
-  * Localization comes with FullCalendar: does not require/use PF-localization
+  * Localization comes with FullCalendar: does not require/use PF-localization. Just set `locale="fr"` for example on the Schedule.
   * New view names (`dayGridMonth`, `dayGridWeek`, `dayGridDay`, `timeGridWeek`, `timeGridDay`, `listYear`,` listMonth`, `listWeek`, `listDay`): old ones are translated by Schedule component
   * `ScheduleEntryMoveEvent`: new properties `yearDelta` and `monthDelta`
   * `ScheduleEntryResizeEvent`: new properties `yearDelta` and `monthDelta`: splitted properties between start and end (up to PF 7.0 only end)
