@@ -27,6 +27,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Schedule
   * The JavaScript library (FullCalendar) was updated to version 5. It uses a different DOM structure with potentially new or changed CSS style classes. Check if your custom CSS for the schedule still applies if you have any.
   * If you are using a custom `extender` function, check your JavaScript code: Many FullCalendar settings have been renamed or changed - see the FullCalendar upgrade guide at https://fullcalendar.io/docs/upgrading-from-v4
+  * New Locale customization labels for `year, list, moreLinkText, noEventsText`
 * Client-Side-Validation 
   * `PrimeFaces.util.ValidationContext` now is `PrimeFaces.validation.ValidationContext`
   * `PrimeFaces.validation.ValidationContext` is now a a real "context object" and most util methods has been moved to `PrimeFaces.validation.Utils`
