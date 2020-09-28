@@ -32,6 +32,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * `PrimeFaces.util.ValidationContext` now is `PrimeFaces.validation.ValidationContext`
   * `PrimeFaces.validation.ValidationContext` is now a a real "context object" and most util methods has been moved to `PrimeFaces.validation.Utils`
 * Facelet function `p:resolveWidgetVar` now returns the widget var name only, instead of `PF('widgetVarName')`.
+* AutoComplete
+  * Event `moreText` is renamed to `moreTextSelect`.
 
 #### Others
 * Cache
@@ -48,6 +50,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 #### New Features
 * FileUpload
   * supports chunking and resume (see https://primefaces.github.io/primefaces/9_0/#/components/fileupload?id=chunking-and-resume)
+* FileDownload
+  * supports ajax (see https://primefaces.github.io/primefaces/9_0/#/components/filedownload?id=ajax-downloading)
 * MultiViewState
   * supports client window mode (see https://primefaces.github.io/primefaces/9_0/#/core/multiviewstate)
 * Prime Cient Window
