@@ -54,7 +54,9 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * MultiViewState
   * supports client window mode (see https://primefaces.github.io/primefaces/9_0/#/core/multiviewstate)
 * Prime Cient Window
-  * improved implementation of JSF Client Window mode - see https://primefaces.github.io/primefaces/9_0/#/core/clientwindow
+  * improved implementation of JSF Client Window mode (see https://primefaces.github.io/primefaces/9_0/#/core/clientwindow)
+* DatePicker
+  * added (lazy) date meta model to set disabled dates (see https://primefaces.github.io/primefaces/9_0/#/components/datepicker?id=date-meta-data-model)
 
 ## 7.0 to 8.0
 
