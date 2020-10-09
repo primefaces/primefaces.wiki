@@ -34,6 +34,8 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Facelet function `p:resolveWidgetVar` now returns the widget var name only, instead of `PF('widgetVarName')`.
 * AutoComplete
   * Event `moreText` is renamed to `moreTextSelect`.
+* DataTable
+  * TODO: sorting reworked - see https://github.com/primefaces/primefaces/pull/6390
 
 #### Others
 * Cache
