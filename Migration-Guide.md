@@ -55,7 +55,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
   * supports ajax (so `ajax="false"` is not required anymore) (see https://primefaces.github.io/primefaces/9_0/#/components/filedownload?id=ajax-downloading)
 * MultiViewState
   * supports client window mode (see https://primefaces.github.io/primefaces/9_0/#/core/multiviewstate)
-* Prime Cient Window
+* Prime Client Window
   * improved implementation of JSF Client Window mode (see https://primefaces.github.io/primefaces/9_0/#/core/clientwindow)
 * DatePicker
   * added (lazy) metamodel to set disabled dates (see https://primefaces.github.io/primefaces/9_0/#/components/datepicker?id=date-metadata-model)
