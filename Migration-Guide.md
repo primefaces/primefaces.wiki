@@ -58,7 +58,7 @@ This is the migration guide to different PrimeFaces versions. Feel free to drop 
 * Prime Client Window
   * improved implementation of JSF Client Window mode (see https://primefaces.github.io/primefaces/9_0/#/core/clientwindow)
 * DatePicker
-  * added (lazy) metamodel to set disabled dates (see https://primefaces.github.io/primefaces/9_0/#/components/datepicker?id=date-metadata-model)
+  * added (lazy) metamodel to set disabled and style class (see https://primefaces.github.io/primefaces/9_0/#/components/datepicker?id=date-metadata-model)
 
 ## 7.0 to 8.0
 
