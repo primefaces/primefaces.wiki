@@ -498,7 +498,7 @@ PrimeFaces.locales ['de'] = {
         'datatable.sort.DESC': 'Spalten absteigend sortieren',
         'columntoggler.CLOSE': 'Schließen',
         'overlaypanel.CLOSE': 'Schließen'
-    }
+    },
     messages: {  //optional for Client Side Validation
         'javax.faces.component.UIInput.REQUIRED': '{0}: Eingabe erforderlich.',
         'javax.faces.converter.IntegerConverter.INTEGER': '{2}: \'{0}\' muss eine Zahl mit einer oder mehr Ziffern sein.',
