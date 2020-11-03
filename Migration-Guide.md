@@ -1,8 +1,10 @@
-# **DEPRECATED** the migration guide has been moved to the offical docs, so please dont use this anymore! Sources: https://github.com/primefaces/primefaces/tree/master/docs/migrationguide
+# **DEPRECATED** the migration guide has been moved to the official docs, so please don't use this anymore!
 
+# View: https://primefaces.github.io/primefaces/9_0/#/../migrationguide/9_0
 
+# Sources: https://github.com/primefaces/primefaces/tree/master/docs/migrationguide
 
-This is the migration guide to different PrimeFaces versions. Feel free to drop a comment to add any missing points. Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
+Please note that this is not a changelog as it only lists changes that may cause backward compatibility issues in your applications.
 
 ## 8.0 to 9.0
 
