@@ -901,7 +901,7 @@ PrimeFaces.locales ['ro'] = {
     closeText: 'Închide',
     prevText: 'Înapoi',
     nextText: 'Înainte',
-    currentText: 'Acasă',
+    currentText: 'Astăzi',
     monthNames: ['Ianuarie', 'Februarie', 'Martie', 'Aprilie', 'Mai', 'Iunie', 'Iulie', 'August', 'Septembrie', 'Octombrie', 'Noiembrie', 'Decembrie'],
     monthNamesShort: ['Ian', 'Feb', 'Mar', 'Apr', 'Mai', 'Iun', 'Iul', 'Aug', 'Sep', 'Oct', 'Noi', 'Dec'],
     dayNames: ['Duminică', 'Luni', 'Marți', 'Miercuri', 'Joi', 'Vineri', 'Sâmbătă'],
