@@ -106,7 +106,7 @@ Note the following only applies to documentation/articles meant to be published 
 Pay special attention to this
 -----------------------------
 
-All PrimeFaces software is distributed under the **Apache License 2.0** open source license, and your contributions
+All PrimeFaces software is distributed under the **MIT License** open source license, and your contributions
 will be licensed in the same way.
 
 If you work for a company which, by the way or place in which your code was written, by your contract terms 
