@@ -232,7 +232,7 @@ PrimeFaces.locales ['pt_BR'] = {
         'javax.validation.constraints.AssertTrue.message': 'deve ser verdadeiro',
         'javax.validation.constraints.DecimalMax.message': 'deve ser menor ou igual a {0}',
         'javax.validation.constraints.DecimalMin.message': 'deve ser maior ou igual a {0}',
-        'javax.validation.constraints.Digits.message': 'valor numérico fora dos limites (<{0} dígitos>.<{1} dígitos> esperado)',
+        'javax.validation.constraints.Digits.message': 'valor numérico fora dos limites (&lt;{0} digitos&gt;.&lt;{1} digitos&gt; eesperado).',
         'javax.validation.constraints.Future.message': 'deve estar no futuro',
         'javax.validation.constraints.Max.message': 'deve ser menor ou igual a {0}',
         'javax.validation.constraints.Min.message': 'deve ser maior ou igual a {0}',
