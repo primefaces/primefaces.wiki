@@ -54,6 +54,7 @@ About the code you contribute
     codebase should not render it unstable in any way.
   - All your code should be easy to read and understand by a human.
   - There should be no compilation warnings at all.
+  - Deactivate auto-formatting features of your IDE.
 
 ### Performance guidelines:
   - Use index-loop instead of for-each over ArrayLists (see https://issues.apache.org/jira/browse/MYFACES-3130)
