@@ -2,6 +2,93 @@ Components like calendar, schedule and features such as client side validation u
 
 PrimeFaces only provides English translations by default, if you'd like to share translations, please contribute to this wiki.
 
+## Server Localization
+Server localization is handled by include a custom Messages.properties file for your language(s) in the location such as `\org\primefaces\Messages.properties` of your JAR or WAR file. For example for a German translation of this file you would include a default `Messages_de.properties` file.
+
+### American English (Messages_en.properties)
+```properties 
+primefaces.captcha.INVALID = {0}: Validation Error: Value is not valid.
+primefaces.captcha.INVALID_detail = {0}: ''{1}'' does not match the displayed text.
+primefaces.password.INVALID_MATCH = {0}: Validation Error.
+primefaces.password.INVALID_MATCH_detail = {0} should match with {1}.
+primefaces.tree.REQUIRED = {0}: Validation Error.
+primefaces.tree.REQUIRED_detail = Selection is required.
+primefaces.datatable.aria.FILTER_BY = Filter by {0}
+primefaces.paginator.aria.HEADER = Pagination
+primefaces.paginator.aria.FIRST_PAGE = First Page
+primefaces.paginator.aria.PREVIOUS_PAGE = Previous Page
+primefaces.paginator.aria.NEXT_PAGE = Next Page
+primefaces.paginator.aria.LAST_PAGE = Last Page
+primefaces.paginator.aria.ROWS_PER_PAGE = Rows Per Page
+primefaces.datatable.aria.HEADER_CHECKBOX_ALL = Select All
+primefaces.dialog.aria.CLOSE = Close
+primefaces.messages.aria.CLOSE = Close
+primefaces.messages.aria.INFO = Information
+primefaces.messages.aria.ERROR = Error
+primefaces.messages.aria.WARN = Warning
+primefaces.messages.aria.FATAL = Fatal
+primefaces.rowtoggler.aria.ROW_TOGGLER = Toggle Row
+primefaces.datatable.SORT_LABEL = Sort
+primefaces.datatable.SORT_ASC = Ascending
+primefaces.datatable.SORT_DESC = Descending
+primefaces.rowgrouptoggler.aria.ROW_GROUP_TOGGLER = Toggle Row Group
+primefaces.slider.OUT_OF_RANGE = {0}: Validation Error: Value is out of range.
+primefaces.calendar.OUT_OF_RANGE = {0}: Validation Error: Value must be between {1} and {2}.
+primefaces.calendar.MIN_DATE = {0}: Validation Error: Value must be {1} or later.
+primefaces.calendar.MAX_DATE = {0}: Validation Error: Value must be {2} or before.
+primefaces.calendar.INVALID = {0}: Validation Error: Value is not valid.
+primefaces.calendar.DATE_INVALID_RANGE_MESSAGE_ID = {0}: Validation Error: Start date is greater than the end date.
+primefaces.panel.aria.TOGGLE = Toggle Panel
+primefaces.panel.aria.OPTIONS_MENU = Toggle Options Menu
+primefaces.fileupload.VIRUS_TOTAL_FILE = Virus Total has identified file '{0}' potentially dangerous
+primefaces.fileupload.CLAM_AV_FILE = ClamAV has identified file '{0}' as potentially dangerous with message '{1}'
+primefaces.input.aria.filter = Filter
+```
+### German (Messages_de.properties)
+
+```properties
+primefaces.calendar.DATE_INVALID_RANGE_MESSAGE_ID = {0}: Validierungsfehler: Startdatum ist größer als das Enddatum.
+primefaces.calendar.INVALID = {0}: Überprüfungsfehler: Wert ist nicht gültig.
+primefaces.calendar.MAX_DATE = {0}: Überprüfungsfehler: Wert muss {2} oder früher sein.
+primefaces.calendar.MIN_DATE = {0}: Überprüfungsfehler: Wert muss {1} oder später sein.
+primefaces.calendar.OUT_OF_RANGE = {0}: Überprüfungsfehler: Der Wert muss zwischen {1} und {2} liegen.
+primefaces.captcha.INVALID = {0}: Überprüfungsfehler: Wert ist nicht gültig.
+primefaces.captcha.INVALID_detail = {0}: ''{1}'' stimmt nicht mit dem angezeigten Text überein.
+primefaces.data.EMPTY_MESSAGE = Keine Datensätze gefunden.
+primefaces.datatable.aria.FILTER_BY = Filtern nach {0}
+primefaces.datatable.aria.HEADER_CHECKBOX_ALL = Alles auswählen
+primefaces.datatable.SORT_ASC = Aufsteigend
+primefaces.datatable.SORT_DESC = Absteigend
+primefaces.datatable.SORT_LABEL = Sortieren
+primefaces.dialog.aria.CLOSE = Schließen
+primefaces.fileupload.CLAM_AV_FILE = ClamAV hat die Datei '{0}' mit der Meldung '{1}' als potentiell gefährlich identifiziert
+primefaces.fileupload.VIRUS_TOTAL_FILE = Virus Total hat die Datei '{0}' als potentiell gefährlich identifiziert
+primefaces.input.aria.filter = Filter
+primefaces.messages.aria.CLOSE = Schließen
+primefaces.messages.aria.ERROR = Fehler
+primefaces.messages.aria.FATAL = Schwerwiegender Fehler
+primefaces.messages.aria.INFO = Information
+primefaces.messages.aria.WARN = Warnung
+primefaces.paginator.aria.FIRST_PAGE = Erste Seite
+primefaces.paginator.aria.HEADER = Seitenumbruch
+primefaces.paginator.aria.LAST_PAGE = Letzte Seite
+primefaces.paginator.aria.NEXT_PAGE = Nächste Seite
+primefaces.paginator.aria.PREVIOUS_PAGE = Vorherige Seite
+primefaces.paginator.aria.ROWS_PER_PAGE = Zeilen pro Seite
+primefaces.panel.aria.OPTIONS_MENU = Optionsmenü umschalten
+primefaces.panel.aria.TOGGLE = Bedienfeld ein- und ausblenden
+primefaces.password.INVALID_MATCH = {0}: Validierungsfehler.
+primefaces.password.INVALID_MATCH_detail = {0} sollte mit {1} übereinstimmen.
+primefaces.rowgrouptoggler.aria.ROW_GROUP_TOGGLER = Zeilengruppe umschalten
+primefaces.rowtoggler.aria.ROW_TOGGLER = Zeile umschalten
+primefaces.slider.OUT_OF_RANGE = {0}: Validierungsfehler: Wert liegt außerhalb des Bereichs.
+primefaces.tree.REQUIRED = {0}: Überprüfungsfehler.
+primefaces.tree.REQUIRED_detail = Auswahl ist zwingend erforderlich.
+```
+
+## Client Localization
+This is handled with a client side api called PrimeFaces Locales. A client side locale is basically a javascript object with various settings, en_US is the default locale provided out of the box. In case you need to support another locale, settings should be extended with the new information.
+
 ### American English
 ```js
 PrimeFaces.locales ['en_US'] = {
