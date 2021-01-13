@@ -122,7 +122,7 @@ PrimeFaces.locales ['en_US'] = {
     moreLinkText: 'More...',
     noEventsText: 'No Events',
     today: 'Today',
-    clear: 'Clear'
+    clear: 'Clear',
     aria: {
         'paginator.PAGE': 'Page {0}',
         'calendar.BUTTON': 'Show Calendar',
@@ -581,7 +581,7 @@ PrimeFaces.locales ['de'] = {
     day: 'Tag',
     allDayText: 'Ganzer Tag',
     today: 'Heute',
-    clear: 'Löschen'
+    clear: 'Löschen',
     aria: {
         'paginator.PAGE': 'Seite {0}',
         'calendar.BUTTON': 'Kalendar anzeigen',
