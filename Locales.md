@@ -1198,7 +1198,7 @@ PrimeFaces.locales ['lv'] = {
     isRTL: false,
     showMonthAfterYear: false,
     yearSuffix:'',
-    timeOnlyTitle: 'Tikai Laiks',
+    timeOnlyTitle: 'Tikai laiks',
     timeText: 'Laiks',
     hourText: 'Stunda',
     minuteText: 'Minūte',
