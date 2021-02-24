@@ -1,3 +1,13 @@
+# DEPRECATED!!!
+```diff
+! Warning this page is considered deprecated as PrimeFaces now includes client and server locale bundles for various languages. 
+! If you have an update or a new language please submit an issue https://github.com/primefaces/primefaces/issues
+! Include your changes in the ticket.  
+! American English below should be the template which you use for translating both server and client side messages.
+```
+
+
+## Info
 Components like calendar, schedule and features such as client side validation use PrimeFaces Locales Javascript API to display localized values. Add the locales you support in a javascript file and reference it in your page. 
 
 PrimeFaces only provides English translations by default, if you'd like to share translations, please contribute to this wiki.
