@@ -1,6 +1,6 @@
 # DEPRECATED!!!
 ```diff
-! Warning this page is considered deprecated as PrimeFaces now includes client and server locale bundles for various languages. 
+! Warning this page is deprecated as PrimeFaces 10+ includes locales for various languages. 
 ! If you have an update or a new language please submit an issue https://github.com/primefaces/primefaces/issues
 ! Include your changes in the ticket.  
 ! American English below should be the template which you use for translating both server and client side messages.
