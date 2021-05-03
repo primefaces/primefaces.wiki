@@ -20,17 +20,17 @@ Template updates for PrimeFaces X bring the following changes;
 * Ecuador
 * Harmony
 
-## 19 April - 23 April 2021
+## 26 April - 30 April 2021
 * California
 * Paradise
 * Morpheus
 
-## 26 April - 30 April 2021
+## 3 May - 7 May 2021
 * Verona
 * Atlantis
 * Pandora
 
-## 3 May - 7 May 2021
+## 10 May - 14 May 2021
 * Siberia
 * Icarus
 * Omega
