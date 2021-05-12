@@ -28,11 +28,10 @@ Template updates for PrimeFaces X bring the following changes;
 ## 3 May - 7 May 2021
 * Verona
 * Atlantis
-* Pandora
 
 ## 10 May - 14 May 2021
 * Siberia
-* Icarus
+* Pandora
 * Omega
 
 ## TBA
