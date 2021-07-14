@@ -29,7 +29,7 @@ Template updates for PrimeFaces X bring the following changes;
 * Omega
 * Serenity
 
-## 16 July 2021
+## 16 July - 18 July 2021
 * Ultima
 
 ## 26 July - 30 July 2021
