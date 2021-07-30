@@ -29,7 +29,5 @@ Template updates for PrimeFaces X bring the following changes;
 * Omega
 * Serenity
 * Ultima
-
-## 26 July - 30 July 2021
 * Sapphire
 * Barcelona
