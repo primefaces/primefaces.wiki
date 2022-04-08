@@ -1,7 +1,11 @@
 # Getting Started
 
 ## Overview
-PrimeFaces Designer is a sass based theme api for developing PrimeFaces themes. The bundle consists of an application containing the visual editor, sass api, all pre-built themes and a sample page with various components to test while designing your theme. The tool can be used in two ways; first approach is the visual ui theme editor and other one is editing the sass variables directly from the code.
+PrimeFaces Designer is a SASS based theme API for developing PrimeFaces themes. The bundle consists of an application containing the visual editor, SASS API, all pre-built themes and a sample page with various components to test while designing your theme.
+
+The tool can be used in two ways:
+1) visual UI theme editor
+2) editing the SASS variables directly in the code
 
 The designer is implemented as a maven web application featuring various components to test your theme during the design process. It has a built-in jetty server so to run the application locally, extract the contents of the designer zip file and run the following command.
 
@@ -15,15 +19,16 @@ local environment, now it is time to create your own theme.
 ## Visual Editor
 
 The visual editor offers an easy way for rapid prototyping so that a theme can be designed on the fly using UI elements such 
-as color pickers. Once the theme is ready, the download option generates a theme.css file that can be included in your 
-project. Note that visual editor uses a small subset of the actual sass api, for more advanced cases such as implementing 
+as color pickers. Once the theme is ready, the download option generates a `theme.css` file that can be included in your 
+project.
+Note that visual editor uses a small subset of the actual SASS API. For more advanced cases, such as implementing 
 a style guide, code editor should be preferred.
 
 ## Code Editor
 
 Code editor mode is enabled by changing the `JSF_APP_EDITOR` variable in web.xml configuration file located in the 
 `src/main/webapp/WEB-INF` folder. The default value is `visual` and `code` should be set instead to design a theme with 
-the sass api directly.
+the SASS API directly.
 
 ```xml
 <context-param>
@@ -44,14 +49,13 @@ To begin with navigate to the `src/main/webapp/resources/primefaces-mytheme` fol
     * **_extensions.scss:** Customizations to the theme
     * **theme.scss:** Main theme file that imports the scss files required for the theme
     
-A theme.css file needs to be generated whenever a file imported by the theme.scss is changed, this is done by the 
-following SASS command.
+A `theme.css` file needs to be generated whenever a file imported by the `theme.scss` is changed. This is done by the following SASS command:
 
 ```bash
 sass --update src/main/webapp/resources:src/main/webapp/resources
 ```
 
-Watch mode is handy so that sass listens to your changes and generates the css automatically.
+Watch mode is handy so that SASS listens to your changes and generates the css automatically.
 
 ```bash
 sass --watch src/main/webapp/resources:src/main/webapp/resources
@@ -66,11 +70,11 @@ A wide range of variables are available to customize different aspects of the co
 
 ## Customization
 
-Designer API is located inside the resources/designer folder and an actual theme imports _fonts, _extensions, _variables 
-and the main _core.scss from the designer folder. In case you need to make structural changes to the design system, 
-add these changes to the _extensions.scss files instead of editing the .scss files inside the designer folder to avoid 
+Designer API is located inside the `resources/designer` folder and an actual theme imports `_fonts`, `_extensions`, `_variables `
+and the main `_core.scss` from the designer folder. In case you need to make structural changes to the design system, 
+add these changes to the `_extensions.scss` files instead of editing the `*.scss` files inside the designer folder to avoid 
 any maintenance issues. Designer is updated periodically for improvements and updating is done by replacing the designer 
-folder only. For seamless updates, never edit the designer folder as _extensions.scss file is created for this purpose.
+folder only. For seamless updates, never edit the designer folder as `_extensions.scss` file is created for this purpose.
 
 ### Font Family
 
