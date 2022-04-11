@@ -78,12 +78,12 @@ folder only. For seamless updates, never edit the designer folder as `_extension
 
 ### Font Family
 
-Font of the theme is configured with the following steps.
+Font of the theme is configured with the following steps:
 
 <ul>
-    <li> Place the font artifacts such as eot, woff files inside the fonts.</li>
+    <li>Place the font artifacts such as eot, woff files inside the fonts.</li>
     <li>Define the font-face and import the font files using the JSF resource el expression.</li>
-    <li>Change the $fontFamily at _variables.scss.</li>
+    <li>Change the `$fontFamily` at `_variables.scss`.</li>
 </ul>
 
 Following example uses Roboto font for the theme.
