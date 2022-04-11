@@ -143,8 +143,8 @@ $fontFamily:"Roboto","Helvetica Neue",sans-serif;
 ### Theme Size
 
 Component sizes including the font-sizes, margins and paddings are defined using em units which allows changing the 
-overall size, as a result changing the $fontSize variable is enough to scale the components. Default is 14px and example 
-below creates a bigger theme based on a scale of 16px.
+overall size, as a result changing the `$fontSize` variable is enough to scale the components. Default is `14px` and example 
+below creates a bigger theme based on a scale of `16px`.
 
 #### variables/_common.scss
 
@@ -154,7 +154,7 @@ $fontSize:16px;
 
 ## Build
 
-Once the theme is ready for use, run the following maven command to generate a jar file to use in your actual application.
+Once the theme is ready for use, run the following maven command to generate a JAR file to use in your actual application.
 
 ```bash
 mvn clean install -P build
