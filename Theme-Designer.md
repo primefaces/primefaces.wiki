@@ -61,7 +61,7 @@ Watch mode is handy so that SASS listens to your changes and generates the css a
 sass --watch src/main/webapp/resources:src/main/webapp/resources
 ```
 
-You may now start designing your own theme by changing the variables such as $primaryColor, once the theme.css file is 
+You may now start designing your own theme by changing the variables such as `$primaryColor`, once the theme.css file is 
 generated, use the components menu at the sidebar to view your theme.
 
 ## Full List of SASS Variables
