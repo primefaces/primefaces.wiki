@@ -35,4 +35,4 @@ If you receive compilation errors, it may be due to missing SASS variables. In t
 
 ### 4) Support
 
-Visit the PrimeFaces Templates [Forum](https://github.com/orgs/primefaces/discussions) to create a ticket for assistance.
+Visit the PrimeFaces Templates [Forum](https://github.com/orgs/primefaces/discussions/categories/primefaces-templates) to create a ticket for assistance.
