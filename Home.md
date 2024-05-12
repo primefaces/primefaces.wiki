@@ -44,9 +44,11 @@ This command generates the type declaration file and API docs in `target/type-de
 Refer to the [JavaScript API docs readme](https://github.com/primefaces/primefaces/blob/master/src/main/type-definitions/README.md) for detailed instructions.
 
 ## Pre 7.0
-A specialized Maven plugin is provided for producing JSF artifacts. Initially, you may need to clone and compile the PrimeFaces `maven-jsf-plugin` if the version utilized is not accessible in the Prime Repository.
 
-### Build and Install maven-jsf-plugin before building PrimeFaces
+> [!NOTE]  
+> A specialized Maven plugin is provided for producing JSF artifacts. Initially, you may need to clone and compile the PrimeFaces `maven-jsf-plugin` if the version utilized is not accessible in the Prime Repository.
+
+### Build Maven JSF Plugin
 If you already have maven-jsf-plugin in your local maven repository you can skip this step.
 
 ```bash
@@ -55,5 +57,5 @@ cd maven-jsf-plugin
 mvn clean install
 ```
 
-### Component Development
+### Pre 7.0 Component Development
 PrimeFaces JSF plugin generates the necessary artifacts including component sources, `faces-config.xml`, and facelets taglib. Component developers only need to implement the Renderer classes of the components. Component metadata files are defined under `src/main/resources-maven-jsf` folder.
