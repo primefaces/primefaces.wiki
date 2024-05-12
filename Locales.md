@@ -6,4 +6,4 @@
 > Include your changes in the ticket.  
 > American English below should be the template which you use for translating both server and client side messages.
 
-# [Locale Documentation](https://primefaces.github.io/primefaces/14_0_0/#/core/localization)
+See [Locale Documentation](https://primefaces.github.io/primefaces/14_0_0/#/core/localization)
