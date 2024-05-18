@@ -11,7 +11,7 @@
    - Path to the JAR will be used later; it's recommended that you move it into your Visual Studio Code directory
    - Note: this is not the same checkstyle JAR that will be in your .m2 repository after building PrimeFaces
 2. Install [Checkstyle](https://marketplace.visualstudio.com/items?itemName=rianadon.vscode-java-checkstyle) extension in Visual Studio Code
-3. Enable Checkstyle extension by configuring the following settings:
+3. Enable Checkstyle extension by configuring the following `.vscode\settings.json`:
 ```json
     "checkstyle.checkstylePath": "C:\\path\\to\\checkstyle-10.16.0-all.jar",
     "checkstyle.configurationPath": "C:\\path\\to\\primefaces-checkout\\primefaces\\conf\\checkstyle.xml",
