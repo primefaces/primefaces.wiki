@@ -7,12 +7,10 @@
 
 ## Checkstyle
 
-1. Download latest [Checkstyle jar](https://github.com/checkstyle/checkstyle/releases/)
-   - Path to the JAR will be used later; it's recommended that you move it into your Visual Studio Code directory
-   - Note: this is not the same checkstyle JAR that will be in your .m2 repository after building PrimeFaces
-2. Install [Checkstyle](https://marketplace.visualstudio.com/items?itemName=rianadon.vscode-java-checkstyle) extension in Visual Studio Code
+1. Install [Checkstyle](https://marketplace.visualstudio.com/items?itemName=rianadon.vscode-java-checkstyle) extension in Visual Studio Code
+2. In the Extensions settings change Checkstyle to the version you want like `"10.16.0"`. This will download the checkstyle JAR automatically.
 3. Enable Checkstyle extension by configuring the following `.vscode\settings.json`:
 ```json
-    "checkstyle.checkstylePath": "C:\\path\\to\\checkstyle-10.16.0-all.jar",
-    "checkstyle.configurationPath": "C:\\path\\to\\primefaces-checkout\\primefaces\\conf\\checkstyle.xml",
+    "java.checkstyle.version": "10.16.0",
+    "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml"
 ```
