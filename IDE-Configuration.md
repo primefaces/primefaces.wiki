@@ -14,3 +14,5 @@
     "java.checkstyle.version": "10.16.0",
     "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml"
 ```
+
+![image](https://github.com/primefaces/primefaces/assets/4399574/34a8de47-b93f-4dca-92e0-8d994a7f893b)
