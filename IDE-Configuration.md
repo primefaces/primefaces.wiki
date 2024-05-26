@@ -2,8 +2,8 @@
 
 ## Prerequisites (Basic setup)
 
-1. Complete [Buliding Primefaces Snapshots](https://github.com/primefaces/primefaces/wiki#building-primefaces-snapshots)
-2. Complete [primefaces-test Visual Studio Code Quickstart](https://github.com/primefaces/primefaces-test/blob/master/vscode-quickstart.md)
+1. Complete [Building PrimeFaces Snapshots](https://github.com/primefaces/primefaces/wiki#building-primefaces-snapshots)
+2. Complete [Visual Studio Code Quickstart](https://github.com/primefaces/primefaces-test/blob/master/vscode-quickstart.md)
 
 ## Checkstyle
 
