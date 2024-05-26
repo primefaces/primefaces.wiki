@@ -16,3 +16,20 @@
 ```
 
 ![image](https://github.com/primefaces/primefaces/assets/4399574/34a8de47-b93f-4dca-92e0-8d994a7f893b)
+
+## settings.json
+
+Here is an example `settings.json` which configures PrimeFaces for CheckStyle, Java Formatting, and the ability to run the showcase locally without VSCode interfering with hot compilation on changes.
+
+```js
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.checkstyle.version": "10.16.0",
+    "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml",
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "files.watcherExclude": {
+        "**/primefaces-showcase/**": true
+    },
+    "java.format.settings.url": "C:\\dev\\primetek\\primefaces\\conf\\eclipse-checkstyle-formatter.xml"
+}
+```
