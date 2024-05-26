@@ -26,8 +26,8 @@ Here is an example `settings.json` which configures PrimeFaces for CheckStyle, J
     "java.compile.nullAnalysis.mode": "automatic",
     "java.checkstyle.version": "10.16.0",
     "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml",
-    "java.configuration.updateBuildConfiguration": "interactive",
     "java.format.settings.url": "C:\\dev\\primetek\\primefaces\\conf\\eclipse-checkstyle-formatter.xml",
+    "java.configuration.updateBuildConfiguration": "interactive",
     "files.watcherExclude": {
         "**/primefaces-showcase/**": true
     }
