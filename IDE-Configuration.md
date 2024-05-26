@@ -17,7 +17,7 @@
 
 ![image](https://github.com/primefaces/primefaces/assets/4399574/34a8de47-b93f-4dca-92e0-8d994a7f893b)
 
-## settings.json
+## Settings
 
 Here is an example `settings.json` which configures PrimeFaces for CheckStyle, Java Formatting, and the ability to run the showcase locally without VSCode interfering with hot compilation on changes.
 
