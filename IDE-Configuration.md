@@ -29,6 +29,10 @@ Here is an example `settings.json` which configures PrimeFaces for CheckStyle, J
     "java.format.settings.url": "C:\\dev\\primetek\\primefaces\\conf\\eclipse-checkstyle-formatter.xml",
     "java.sources.organizeImports.starThreshold": 5,
     "java.configuration.updateBuildConfiguration": "interactive",
+    "java.completion.favoriteStaticMembers": [
+        "org.junit.jupiter.api.Assertions.*",
+        "org.mockito.Mockito.*"
+    ],
     "files.watcherExclude": {
         "**/primefaces-showcase/**": true
     },
