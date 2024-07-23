@@ -36,10 +36,6 @@ Here is an example `settings.json` which configures PrimeFaces for CheckStyle, J
     ],
     "faces-intellisense.facesVersion": "jakarta-faces-4.0",
     "faces-intellisense.primeExtVersion": "primefaces-extensions-14.0.0",
-    "faces-intellisense.primeVersion": "primefaces-14.0.0",
-    "files.watcherExclude": {
-        "**/primefaces-showcase/**": true
-    }
-
+    "faces-intellisense.primeVersion": "primefaces-14.0.0"
 }
 ```
