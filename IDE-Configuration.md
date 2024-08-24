@@ -15,7 +15,9 @@
     "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml"
 ```
 
-![image](https://github.com/primefaces/primefaces/assets/4399574/34a8de47-b93f-4dca-92e0-8d994a7f893b)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/30d6e5f8-95f9-4811-9cd8-91bff14b0282" width="600">
+</p>
 
 ## Settings
 
