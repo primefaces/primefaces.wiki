@@ -30,7 +30,7 @@ Here is an example `settings.json` which configures PrimeFaces for CheckStyle, J
     "java.checkstyle.version": "10.16.0",
     "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml",
     "java.format.settings.url": "C:\\dev\\primetek\\primefaces\\conf\\eclipse-checkstyle-formatter.xml",
-    "java.sources.organizeImports.starThreshold": 99,
+    "java.sources.organizeImports.starThreshold": 5,
     "java.configuration.updateBuildConfiguration": "automatic",
     "java.completion.favoriteStaticMembers": [
         "org.junit.jupiter.api.Assertions.*",
