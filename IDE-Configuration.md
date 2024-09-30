@@ -26,11 +26,11 @@ Here is an example `settings.json` which configures PrimeFaces for CheckStyle, J
 ```js
 {
     "java.compile.nullAnalysis.mode": "automatic",
-    "java.completion.importOrder": ["java", "jakarta", "javax", "org", "com"],
+    "java.completion.importOrder": ["org.primefaces", "java", "jakarta", "javax"],
     "java.checkstyle.version": "10.16.0",
     "java.checkstyle.configuration": "C:\\dev\\primetek\\primefaces\\conf\\checkstyle.xml",
     "java.format.settings.url": "C:\\dev\\primetek\\primefaces\\conf\\eclipse-checkstyle-formatter.xml",
-    "java.sources.organizeImports.starThreshold": 5,
+    "java.sources.organizeImports.starThreshold": 99,
     "java.configuration.updateBuildConfiguration": "automatic",
     "java.completion.favoriteStaticMembers": [
         "org.junit.jupiter.api.Assertions.*",
