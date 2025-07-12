@@ -14,7 +14,7 @@ Open pom.xml and update the PrimeFaces dependency.
 
 ### 2) SASS Theme
 
-Visit the [primefaces-sass-theme](https://github.com/primefaces/primefaces-sass-theme/releases) and download the release that matches the PrimeFaces version. Extract the contents of the bundle copy the **theme-base** folder, and update the designer folder at **/src/main/webapp/resources/sass/theme/designer** with the new content. The final structure should be like the following;
+Visit the [primefaces-sass-theme](https://github.com/primefaces/primefaces/tree/master/primefaces-themes) and download the release that matches the PrimeFaces version. Extract the contents of the bundle copy the **theme-base** folder, and update the designer folder at **/src/main/webapp/resources/sass/theme/designer** with the new content. The final structure should be like the following;
 
 - /src/main/webapp/resources/sass/theme/designer
     - _colors.scss
